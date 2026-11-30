@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "neuronia",
+      "title_cn": "神经元",
+      "summary": "No description available",
+      "summary_cn": "暂无描述",
+      "comment": "监管落地对行业是双刃剑，合规成本飙升，小玩家可能被挤出市场。",
+      "url": "https://github.com/MacWulf/neuronia",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "技术动态",
+      "title": "from-scratch-neural-networks",
+      "title_cn": "从头开始神经网络",
+      "summary": "A collection of real multilayer perceptrons (MLPs) implemented from scratch in pure JavaScript. ",
+      "summary_cn": "用纯 JavaScript 从头开始​​实现的真实多层感知器 (MLP) 的集合。",
+      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "url": "https://github.com/smartlegionlab/from-scratch-neural-networks",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "AI论文",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "title_cn": "MultiVerse：用于真实世界任务委派的值得信赖的工具使用基准",
+      "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Mor...",
+      "summary_cn": "随着代理的改进，用户委派越来越复杂的任务，涉及跨多个服务的工具调用序列。这些请求通常不完整或受到限制，要求代理要求澄清或遵循改变他们通常使用工具和沟通方式的指示。摩尔...",
+      "comment": "基准测试成绩亮眼，但测试集和实际场景是两码事，别被数字忽悠。",
+      "url": "http://arxiv.org/abs/2611.37957v1",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "AI论文",
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "title_cn": "植根于想象力：不确定、动态环境中信念引导的具体任务规划",
+      "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs abou...",
+      "summary_cn": "家庭中的机器人面临着各种不确定性：未知的物体位置、未说明的排列偏好以及可能以不明确的习惯移动物品的室友。这种设置需要基于想象力的规划：不仅由观察到的状态驱动，而且还由关于事物的信念驱动。...",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "http://arxiv.org/abs/2611.37955v1",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "AI论文",
+      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+      "title_cn": "本地事务：在线共形预报中的校准要求",
+      "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing mode...",
+      "summary_cn": "本文强调了本地校准要求（LCR）对于实时、风险意识决策支持中使用的概率预测模型的重要性。我们首先形式化概率预测模型的不同粒度的校准要求并分析现有模式...",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://arxiv.org/abs/2611.37953v1",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "新产品",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "title_cn": "印度 Astrobase 融资 7500 万美元用于建造 SpaceX 式的可重复使用火箭",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "summary_cn": "这家总部位于班加罗尔的初创公司计划于 2029 年进行首次轨道发射，其火箭采用与 SpaceX 猛禽相同的燃烧循环发动机提供动力。",
+      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "source": "TechCrunch",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "新产品",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "title_cn": "无论你用人工智能做什么，都不要用它来秘密记录你的日期",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "summary_cn": "一位对冲基金经理如此痴迷于优化他对浪漫的追求，以至于他秘密地记录了他的约会。",
+      "comment": "跑分赢了，实际用起来怎么样？用户体感比数字更重要。",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch",
+      "date": "2026-11-29"
+    },
+    {
+      "category": "新产品",
+      "title": "Is the newsletter business slowing down?",
+      "title_cn": "时事通讯业务正在放缓吗？",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "summary_cn": "像 Substack 和 Beehiiv 这样的平台正在拥挤的收件箱、成熟的业务和人工智能中导航。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "source": "TechCrunch",
+      "date": "2026-11-29"
+    },
+    {
+      "category": "行业热点",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "title_cn": "据报道 Nvidia 第四季度游戏 GPU 供应量再削减 20-30%",
+      "summary": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "summary_cn": "据报道 Nvidia 第四季度游戏 GPU 供应量再削减 20-30%",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "source": "Hacker News",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "行业热点",
+      "title": "Claude and I found a dwarf planet candidate",
+      "title_cn": "克劳德和我找到了一颗矮行星候选者",
+      "summary": "https://www.scientificamerican.com/article/amateur-astronome...",
+      "summary_cn": "https://www.scientificamerican.com/article/amateur-astronome...",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": "Hacker News",
+      "date": "2026-11-29"
+    }
+  ]
+}
