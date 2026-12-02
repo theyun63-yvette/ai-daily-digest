@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "neuronia",
+      "title_cn": "神经炎",
+      "summary": "Learn about neural networks through play! An autonomous AI-driven RPG where a neural adventurer learns to explore, fight, survive, and evolve through reinforcement learning.",
+      "summary_cn": "通过游戏了解神经网络！一款由人工智能驱动的自主角色扮演游戏，其中一位神经冒险者通过强化学习学会探索、战斗、生存和进化。",
+      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "url": "https://github.com/MacWulf/neuronia",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "技术动态",
+      "title": "prompt-engineering-guide",
+      "title_cn": "提示工程指南",
+      "summary": "Complete guide to prompt engineering — techniques, patterns, anti-patterns, and real-world examples for GPT-4, Claude, Gemini, and open-source LLMs",
+      "summary_cn": "提示工程完整指南——适用于GPT-4、Claude、Gemini和开源LLM的技术、模式、反模式和真实案例",
+      "comment": "社区狂欢，实际部署成本你考虑过吗？",
+      "url": "https://github.com/AI-Prompt-Development/prompt-engineering-guide",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "AI论文",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "title_cn": "知其所在尚不足：评估搜索代理中的多模态证据获取",
+      "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks ...",
+      "summary_cn": "代理搜索使代理能够发现相关来源并获取证据，以支持推理、规划和决策。端到端评估将这些能力结合在一起，使得在发现来源后发生的故障难以诊断。因此，我们推出了包含 802 项任务的 InSite-Bench。...",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "http://arxiv.org/abs/2612.02456v1",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "AI论文",
+      "title": "WASD: Writing Agents Steer Dreams",
+      "title_cn": "WASD：写作代理人引导梦想",
+      "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably...",
+      "summary_cn": "通用型智能体具有强大的空间和任务推理能力，但对于闭环控制来说速度太慢；机器人基础模型（RFM）能够以控制速率运行，但在分布外状态下表现不佳。将两者结合起来是一个自然的选择，但需要一个轻量级接口，以便智能体能够可靠地...",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://arxiv.org/abs/2612.02446v1",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "AI论文",
+      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "title_cn": "SpatialPaw：将空间推理委托给快速、轻量级的无训练代理",
+      "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, ...",
+      "summary_cn": "多步空间智能体通过跨回合规划和编写工具调用代码，实现强大的 3D/4D 推理能力，但即使在大模型中，这种迭代循环也会导致繁重的多回合解码和工具延迟，并且由于未恢复的代码错误，在轻量级视觉-语言模型（VLM）中也存在困难。...",
+      "comment": "社区狂欢，实际部署成本你考虑过吗？",
+      "url": "http://arxiv.org/abs/2612.02447v1",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "新产品",
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "title_cn": "杰夫·迪恩的新创公司Discovery Loop筹集了高达12亿美元的种子轮融资",
+      "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+      "summary_cn": "这位著名的创始人并未透露Discover Loop希望销售的产品详情，但他确实表示，该团队使用代理从零开始构建了其所有基础设施。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "source": "TechCrunch",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "新产品",
+      "title": "Waymo is opening its robotaxi services to teens in six more cities",
+      "title_cn": "Waymo 将在另外六座城市向青少年开放其自动驾驶出租车服务",
+      "summary": "Teens can now hail Waymo robotaxis in eight cities total.",
+      "summary_cn": "青少年现在总共可以在八个城市搭乘Waymo自动驾驶出租车。",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+      "source": "TechCrunch",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "新产品",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "title_cn": "伯尼·桑德斯宣布人工智能为“国家紧急状态”，并呼吁国会“防止人类灾难”",
+      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "summary_cn": "参议员的警告正值人工智能成为国会山关注焦点之际，Nvidia首席执行官黄仁勋正在多位议员面前作证。",
+      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source": "TechCrunch",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "行业热点",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "title_cn": "后量子 WireGuard、WireGuard v2、持续的人工智能发现等等",
+      "summary": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "summary_cn": "后量子 WireGuard、WireGuard v2、持续的人工智能发现等等",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "Hacker News",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "行业热点",
+      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+      "title_cn": "“权利怪兽”：人工智能人格的法律、伦理和科学问题",
+      "summary": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+      "summary_cn": "“权利怪兽”：人工智能人格的法律、伦理和科学问题",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://therightsmonster.org/",
+      "source": "Hacker News",
+      "date": "2026-12-02"
+    }
+  ]
+}
