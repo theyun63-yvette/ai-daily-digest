@@ -1,110 +1,110 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "items": [
+    {
+      "category": "技术动态",
+      "title": "ai-crypto-signals",
+      "title_cn": "ai-加密货币-信号",
+      "summary": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
+      "summary_cn": "适用于Windows的AI加密货币信号机器人。实时入场、止盈和止损，适用于比特币、以太坊和顶级山寨币。可用作桌面应用程序或Telegram机器人。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
+      "date": "2026-12-05"
+    },
     {
       "category": "技术动态",
       "title": "neuronia",
       "title_cn": "神经炎",
       "summary": "Learn about neural networks through play! An autonomous AI-driven RPG where a neural adventurer learns to explore, fight, survive, and evolve through reinforcement learning.",
       "summary_cn": "通过游戏了解神经网络！一款由人工智能驱动的自主角色扮演游戏，其中一位神经冒险者通过强化学习学会探索、战斗、生存和进化。",
-      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
       "url": "https://github.com/MacWulf/neuronia",
-      "date": "2026-12-04"
-    },
-    {
-      "category": "技术动态",
-      "title": "prompt-engineering-guide",
-      "title_cn": "提示工程指南",
-      "summary": "Complete guide to prompt engineering — techniques, patterns, anti-patterns, and real-world examples for GPT-4, Claude, Gemini, and open-source LLMs",
-      "summary_cn": "提示工程完整指南——针对 GPT-4、Claude、Gemini 和开源 LLM 的技巧、模式、反模式和真实案例",
-      "comment": "社区狂欢，实际部署成本你考虑过吗？",
-      "url": "https://github.com/AI-Prompt-Development/prompt-engineering-guide",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     },
     {
       "category": "AI论文",
-      "title": "Grounded Policy Learning for Computer Use Agents",
-      "title_cn": "用于计算机使用代理的基于事实的策略学习",
-      "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute...",
-      "summary_cn": "多模态大语言模型催生了计算机使用代理（CUA），它们能够感知屏幕截图，并在较长的时间范围内操作真实的桌面应用程序。然而，这些代理经常采取对于手头的任务来说是合理的，但并不基于给定屏幕的操作。我们将此归因于...",
-      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
-      "url": "http://arxiv.org/abs/2612.04357v1",
-      "date": "2026-12-04"
-    },
-    {
-      "category": "AI论文",
-      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
-      "title_cn": "FLIP：用于大型前馈网络的快速准确的全局 Lipschitz 估计",
-      "summary": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast a...",
-      "summary_cn": "神经网络的 Lipschitz 常数广泛应用于鲁棒性、控制、泛化界限和训练稳定性。随着现代神经网络的规模不断扩大，现有的利普希茨估计方法要么非常耗时，要么过于宽松。在本文中，我们重点关注快速的……...",
-      "comment": "监管落地对行业是双刃剑，合规成本飙升，小玩家可能被挤出市场。",
-      "url": "http://arxiv.org/abs/2612.04353v1",
-      "date": "2026-12-04"
-    },
-    {
-      "category": "AI论文",
-      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
-      "title_cn": "双条件架构：用于优化多时域需求预测的混合神经方法",
-      "summary": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forec...",
-      "summary_cn": "即使已经有预测，多时域需求预测仍存在与时间准确性和累计需求量估算相关的挑战。本研究提出了双条件架构 (DCA)，这是一种混合型模块化神经网络架构，旨在优化现有预测。...",
-      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
-      "url": "http://arxiv.org/abs/2612.04348v1",
-      "date": "2026-12-04"
-    },
-    {
-      "category": "新产品",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "title_cn": "T. Rowe Price 为后期初创企业筹集了 8.8 亿美元",
-      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-      "summary_cn": "T. Rowe Price是一家有着89年历史的公司，以共同基金而闻名，该公司刚刚筹集了约8.8亿美元，用于在Anthropic和Databricks等大型初创公司上市前对其进行投资。",
+      "title": "Agentic Geometric Perception",
+      "title_cn": "主动几何感知",
+      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observ...",
+      "summary_cn": "AI 代理开辟了一种全新的问题解决范式，在这种范式中，它们动态地组合工具、检查中间结果并调整策略，而不是遵循固定的程序。我们探索了这种能力在几何感知、从视觉观察中恢复 3D 结构和运动方面的应用。...",
       "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "source": "TechCrunch",
-      "date": "2026-12-04"
+      "url": "http://arxiv.org/abs/2612.06322v1",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "AI论文",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "title_cn": "LiteCa：用于扩散加速的内存高效特征缓存",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level...",
+      "summary_cn": "特征缓存通过在不同时间步之间重用中间特征来加速扩散变压器（DiT）。最近，基于预测的方法表明，模块特征在不同时间步之间以可预测的方式演变，从而能够进行时间外推以预测特征。然而，存储模块级...",
+      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "url": "http://arxiv.org/abs/2612.06318v1",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "AI论文",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "title_cn": "在不到 50 个 GPU 小时内从零开始训练富有表现力的视频扩散世界模型",
+      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fin...",
+      "summary_cn": "自回归视频扩散已成为一种有前景的方法，可用于训练能够模拟动态环境中复杂交互的富有表现力的世界模型。然而，现有视频扩散模型的训练成本通常非常高，这往往会限制开源研究的……...",
+      "comment": "开源阵营再下一城，光看参数没用，能跑起来、好不好用才是关键。",
+      "url": "http://arxiv.org/abs/2612.06312v1",
+      "date": "2026-12-05"
     },
     {
       "category": "新产品",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "title_cn": "英伟达首席执行官黄仁勋的信誉在参议院受到打击",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "summary_cn": "两党的参议员都对英伟达首席执行官黄仁勋的信誉提出质疑，就向中国走私芯片、他与特朗普的关系以及他与一位前Megaspeed高管的婚外情向他施压。",
-      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "title_cn": "在新的SEC备案文件中，随着对黄仁勋的调查仍在继续，Nvidia将矛头指向了自己的高管。",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "summary_cn": "该公司在解释季度报告为何逾期时指出，“高层基调”存在问题。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "source": "TechCrunch",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     },
     {
       "category": "新产品",
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "title_cn": "沃伦表示，黄仁勋对国会撒了谎，应受到起诉",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "summary_cn": "参议院银行委员会的首席民主党议员表示，她将与同事商讨是否将黄晓松移交司法部，以进行可能的刑事起诉。",
-      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "title_cn": "据报道，OpenAI的年化收入徘徊在500亿美元左右",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "summary_cn": "据报道，本季度的收入停滞不前，但该公司表示，其两款全新Frontier车型也存在计费问题，广告收入可能会有所改善。",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "新产品",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "title_cn": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都渴望获得芯片",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "summary_cn": "您想要芯片吗？台积电将再向其位于亚利桑那州的新芯片厂投入1000亿美元。",
+      "comment": "监管落地对行业是双刃剑，合规成本飙升，小玩家可能被挤出市场。",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "source": "TechCrunch",
       "date": "2026-12-04"
     },
     {
       "category": "行业热点",
-      "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-      "title_cn": "我离开了科技巨头，转而投身于人工智能的开发——悲观主义者和鼓吹者都错了",
-      "summary": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-      "summary_cn": "我离开了大型科技公司，转而投身于人工智能的开发——悲观主义者和鼓吹者都错了",
-      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
-      "url": "https://drawsolve.com/blog/building-with-ai",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "title_cn": "OpenAI：光滑四维庞加莱猜想被证伪 [pdf]",
+      "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo...",
+      "summary_cn": "https://github.com/openai/math/tree/main/preprints/Exotic-fo……",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "source": "Hacker News",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     },
     {
       "category": "行业热点",
-      "title": "Personal Finance in Claude",
-      "title_cn": "Claude 中的个人理财",
-      "summary": "Personal Finance in Claude",
-      "summary_cn": "Claude 中的个人理财",
-      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "title_cn": "Make Me a Million-Bench：一个让人工智能在现实世界中创立公司的基准测试",
+      "summary": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "summary_cn": "Make Me a Million-Bench：一个让人工智能在现实世界中创立公司的基准测试",
+      "comment": "性能提升显著，能耗和成本呢？多维度权衡才是真实世界。",
+      "url": "https://andonlabs.com/evals/mmm-bench",
       "source": "Hacker News",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     }
   ]
 }
