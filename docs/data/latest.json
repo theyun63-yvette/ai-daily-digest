@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
     {
       "category": "技术动态",
@@ -9,102 +9,102 @@
       "summary_cn": "适用于Windows的AI加密货币信号机器人。实时入场、止盈和止损，适用于比特币、以太坊和顶级山寨币。可用作桌面应用程序或Telegram机器人。",
       "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
       "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
-      "date": "2026-12-05"
+      "date": "2026-12-06"
     },
     {
       "category": "技术动态",
-      "title": "neuronia",
-      "title_cn": "神经炎",
-      "summary": "Learn about neural networks through play! An autonomous AI-driven RPG where a neural adventurer learns to explore, fight, survive, and evolve through reinforcement learning.",
-      "summary_cn": "通过游戏了解神经网络！一款由人工智能驱动的自主角色扮演游戏，其中一位神经冒险者通过强化学习学会探索、战斗、生存和进化。",
-      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
-      "url": "https://github.com/MacWulf/neuronia",
-      "date": "2026-12-05"
+      "title": "prompt-engineering-guide",
+      "title_cn": "提示词工程指南",
+      "summary": "Complete guide to prompt engineering — techniques, patterns, anti-patterns, and real-world examples for GPT-4, Claude, Gemini, and open-source LLMs",
+      "summary_cn": "提示工程完整指南——适用于GPT-4、Claude、Gemini和开源LLM的技术、模式、反模式和真实案例",
+      "comment": "社区狂欢，实际部署成本你考虑过吗？",
+      "url": "https://github.com/AI-Prompt-Development/prompt-engineering-guide",
+      "date": "2026-12-06"
     },
     {
       "category": "AI论文",
       "title": "Agentic Geometric Perception",
       "title_cn": "主动几何感知",
       "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observ...",
-      "summary_cn": "AI 代理开辟了一种全新的问题解决范式，在这种范式中，它们动态地组合工具、检查中间结果并调整策略，而不是遵循固定的程序。我们探索了这种能力在几何感知、从视觉观察中恢复 3D 结构和运动方面的应用。...",
-      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "summary_cn": "AI 代理开辟了一种全新的问题解决范式，在这种范式中，它们动态地组合工具、检查中间结果并调整策略，而不是遵循固定的程序。我们探索了这种能力在几何感知、从视觉观测中恢复 3D 结构和运动方面的应用。...",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
       "url": "http://arxiv.org/abs/2612.06322v1",
-      "date": "2026-12-05"
+      "date": "2026-12-06"
     },
     {
       "category": "AI论文",
       "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
       "title_cn": "LiteCa：用于扩散加速的内存高效特征缓存",
       "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level...",
-      "summary_cn": "特征缓存通过在不同时间步之间重用中间特征来加速扩散变压器（DiT）。最近，基于预测的方法表明，模块特征在不同时间步之间以可预测的方式演变，从而能够进行时间外推以预测特征。然而，存储模块级...",
-      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "summary_cn": "特征缓存通过在不同时间步之间重用中间特征来加速扩散变压器 (DiT)。最近，基于预测的方法表明，模块特征在不同时间步之间以可预测的方式演变，从而能够进行时间外推以实现特征预测。然而，存储模块级...",
+      "comment": "监管落地对行业是双刃剑，合规成本飙升，小玩家可能被挤出市场。",
       "url": "http://arxiv.org/abs/2612.06318v1",
-      "date": "2026-12-05"
+      "date": "2026-12-06"
     },
     {
       "category": "AI论文",
       "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
       "title_cn": "在不到 50 个 GPU 小时内从零开始训练富有表现力的视频扩散世界模型",
       "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fin...",
-      "summary_cn": "自回归视频扩散已成为一种有前景的方法，可用于训练能够模拟动态环境中复杂交互的富有表现力的世界模型。然而，现有视频扩散模型的训练成本通常非常高，这往往会限制开源研究的……...",
+      "summary_cn": "自回归视频扩散已成为一种有前景的方法，可用于训练能够模拟动态环境中复杂互动的富有表现力的世界模型。然而，现有视频扩散模型的训练成本通常非常高昂，这往往会限制开源研究的……...",
       "comment": "开源阵营再下一城，光看参数没用，能跑起来、好不好用才是关键。",
       "url": "http://arxiv.org/abs/2612.06312v1",
-      "date": "2026-12-05"
+      "date": "2026-12-06"
     },
     {
       "category": "新产品",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "title_cn": "在新的SEC备案文件中，随着对黄仁勋的调查仍在继续，Nvidia将矛头指向了自己的高管。",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "summary_cn": "该公司在解释季度报告为何逾期时指出，“高层基调”存在问题。",
-      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "title_cn": "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "summary_cn": "OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。",
+      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "source": "TechCrunch",
       "date": "2026-12-05"
     },
     {
       "category": "新产品",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "title_cn": "据报道，OpenAI的年化收入徘徊在500亿美元左右",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "summary_cn": "据报道，本季度的收入停滞不前，但该公司表示，其两款全新Frontier车型也存在计费问题，广告收入可能会有所改善。",
-      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "title_cn": "YouTube表示，将从订阅收入中剔除“完全由人工智能生成”的曲目",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "summary_cn": "YouTube没有删除或完全取消AI生成音乐的变现功能。",
+      "comment": "商业化产品发布，先看定价策略，再决定要不要入坑。",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       "source": "TechCrunch",
       "date": "2026-12-05"
     },
     {
       "category": "新产品",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "title_cn": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都渴望获得芯片",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "summary_cn": "您想要芯片吗？台积电将再向其位于亚利桑那州的新芯片厂投入1000亿美元。",
-      "comment": "监管落地对行业是双刃剑，合规成本飙升，小玩家可能被挤出市场。",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "title": "Jensen Huang does not recall",
+      "title_cn": "Jensen Huang 不记得了",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "summary_cn": "英伟达首席执行官黄仁勋在国会闭门听证会上 138 次表示“我不记得”，122 次表示“我不知道”。",
+      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "source": "TechCrunch",
-      "date": "2026-12-04"
-    },
-    {
-      "category": "行业热点",
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "title_cn": "OpenAI：光滑四维庞加莱猜想被证伪 [pdf]",
-      "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo...",
-      "summary_cn": "https://github.com/openai/math/tree/main/preprints/Exotic-fo……",
-      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "source": "Hacker News",
       "date": "2026-12-05"
     },
     {
       "category": "行业热点",
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "title_cn": "Make Me a Million-Bench：一个让人工智能在现实世界中创立公司的基准测试",
-      "summary": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "summary_cn": "Make Me a Million-Bench：一个让人工智能在现实世界中创立公司的基准测试",
-      "comment": "性能提升显著，能耗和成本呢？多维度权衡才是真实世界。",
-      "url": "https://andonlabs.com/evals/mmm-bench",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "title_cn": "MAI Transcribe 2.5：语音识别的新疆域",
+      "summary": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "summary_cn": "MAI Transcribe 2.5：语音识别的新疆域",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
       "source": "Hacker News",
-      "date": "2026-12-05"
+      "date": "2026-12-06"
+    },
+    {
+      "category": "行业热点",
+      "title": "Time to Replace the Managers with AI?",
+      "title_cn": "是时候用人工智能取代经理了吗？",
+      "summary": "Time to Replace the Managers with AI?",
+      "summary_cn": "是时候用人工智能取代经理了吗？",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://openexecutive.ai",
+      "source": "Hacker News",
+      "date": "2026-12-06"
     }
   ]
 }
