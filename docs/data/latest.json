@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "items": [
     {
       "category": "技术动态",
       "title": "ai-crypto-signals",
       "title_cn": "ai-加密货币-信号",
       "summary": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
-      "summary_cn": "适用于Windows的AI加密货币信号机器人。实时入场、止盈和止损，适用于比特币、以太坊和顶级山寨币。可用作桌面应用程序或Telegram机器人。",
+      "summary_cn": "适用于Windows的AI加密货币信号机器人。实时入场、止盈和止损，适用于比特币、以太坊和热门山寨币。可用作桌面应用程序或Telegram机器人。",
       "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
       "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
-      "date": "2026-12-06"
+      "date": "2026-12-07"
     },
     {
       "category": "技术动态",
@@ -19,92 +19,92 @@
       "summary_cn": "提示工程完整指南——适用于GPT-4、Claude、Gemini和开源LLM的技术、模式、反模式和真实案例",
       "comment": "社区狂欢，实际部署成本你考虑过吗？",
       "url": "https://github.com/AI-Prompt-Development/prompt-engineering-guide",
-      "date": "2026-12-06"
+      "date": "2026-12-07"
     },
     {
       "category": "AI论文",
-      "title": "Agentic Geometric Perception",
-      "title_cn": "主动几何感知",
-      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observ...",
-      "summary_cn": "AI 代理开辟了一种全新的问题解决范式，在这种范式中，它们动态地组合工具、检查中间结果并调整策略，而不是遵循固定的程序。我们探索了这种能力在几何感知、从视觉观测中恢复 3D 结构和运动方面的应用。...",
-      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
-      "url": "http://arxiv.org/abs/2612.06322v1",
-      "date": "2026-12-06"
-    },
-    {
-      "category": "AI论文",
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "title_cn": "LiteCa：用于扩散加速的内存高效特征缓存",
-      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level...",
-      "summary_cn": "特征缓存通过在不同时间步之间重用中间特征来加速扩散变压器 (DiT)。最近，基于预测的方法表明，模块特征在不同时间步之间以可预测的方式演变，从而能够进行时间外推以实现特征预测。然而，存储模块级...",
-      "comment": "监管落地对行业是双刃剑，合规成本飙升，小玩家可能被挤出市场。",
-      "url": "http://arxiv.org/abs/2612.06318v1",
-      "date": "2026-12-06"
-    },
-    {
-      "category": "AI论文",
-      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-      "title_cn": "在不到 50 个 GPU 小时内从零开始训练富有表现力的视频扩散世界模型",
-      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fin...",
-      "summary_cn": "自回归视频扩散已成为一种有前景的方法，可用于训练能够模拟动态环境中复杂互动的富有表现力的世界模型。然而，现有视频扩散模型的训练成本通常非常高昂，这往往会限制开源研究的……...",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "title_cn": "AOPSI：用于世界行为模型的辅助策略内自我改进",
+      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert act...",
+      "summary_cn": "机器人学习在很大程度上依赖于专家的示范，而收集这些示范的成本高昂，且多样性往往有限。因此，使用这些示范进行训练的世界动作模型（WAM）存在动作暴露偏差：在闭环执行过程中，预测动作与专家动作存在偏差。...",
       "comment": "开源阵营再下一城，光看参数没用，能跑起来、好不好用才是关键。",
-      "url": "http://arxiv.org/abs/2612.06312v1",
+      "url": "http://arxiv.org/abs/2612.07980v1",
+      "date": "2026-12-07"
+    },
+    {
+      "category": "AI论文",
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "title_cn": "PANAME：用于评估人工智能模型隐私的开源库",
+      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Curren...",
+      "summary_cn": "我们推出了 PANAME（Privacy AuditiNg of AI ModEls，即人工智能模型隐私审计），这是一个用于评估人工智能模型隐私的开源 Python 库。PANAME 提供一个基于模型包装器的统一且模块化的框架，支持通过 API 在本地或远程访问模型，跨越不同的框架和任务。目前...",
+      "comment": "开源阵营再下一城，光看参数没用，能跑起来、好不好用才是关键。",
+      "url": "http://arxiv.org/abs/2612.07943v1",
+      "date": "2026-12-07"
+    },
+    {
+      "category": "AI论文",
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "title_cn": "去噪预测编码：端到端生成式世界模型",
+      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with t...",
+      "summary_cn": "世界模型根据过去的观察和行动预测环境的演变，这是策略学习和规划的基础。现实世界的观察是不完整的，将高层次结构掩埋在感知细节中，因此需要一种随机世界模型，其表示通过端到端学习获得。...",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "http://arxiv.org/abs/2612.07941v1",
+      "date": "2026-12-07"
+    },
+    {
+      "category": "新产品",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "title_cn": "Vibe-coding初创公司Anything在估值达到1亿美元一年后关闭了其AI应用生成器",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "summary_cn": "Anything建议其应用开发客户迁移至竞争对手Replit。",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
       "date": "2026-12-06"
     },
     {
       "category": "新产品",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "title_cn": "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "summary_cn": "OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。",
-      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "title_cn": "总检察长Todd Blanche认为Nvidia没有犯下任何罪行",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "summary_cn": "美国司法部长在多个周日新闻节目中出镜，为英伟达辩护。",
+      "comment": "开源项目值得支持，文档和社区活跃度比 star 数更重要。",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
       "source": "TechCrunch",
-      "date": "2026-12-05"
+      "date": "2026-12-06"
     },
     {
       "category": "新产品",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "title_cn": "YouTube表示，将从订阅收入中剔除“完全由人工智能生成”的曲目",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "summary_cn": "YouTube没有删除或完全取消AI生成音乐的变现功能。",
-      "comment": "商业化产品发布，先看定价策略，再决定要不要入坑。",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "title_cn": "TechCrunch Mobility：Motional首席执行官谈Zoox、人工智能以及现代汽车在推广机器人出租车方面的作用",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "summary_cn": "欢迎回到TechCrunch Mobility，这里是您了解未来交通以及人工智能在其中所扮演角色的中心，而现在，人工智能的作用比以往任何时候都更加重要。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
       "source": "TechCrunch",
-      "date": "2026-12-05"
-    },
-    {
-      "category": "新产品",
-      "title": "Jensen Huang does not recall",
-      "title_cn": "Jensen Huang 不记得了",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "summary_cn": "英伟达首席执行官黄仁勋在国会闭门听证会上 138 次表示“我不记得”，122 次表示“我不知道”。",
-      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "source": "TechCrunch",
-      "date": "2026-12-05"
+      "date": "2026-12-06"
     },
     {
       "category": "行业热点",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "title_cn": "MAI Transcribe 2.5：语音识别的新疆域",
-      "summary": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "summary_cn": "MAI Transcribe 2.5：语音识别的新疆域",
-      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "source": "Hacker News",
-      "date": "2026-12-06"
+      "title": "AI Regulation Updates - EU AI Act Implementation",
+      "title_cn": "人工智能监管最新动态 - 《欧盟人工智能法案》实施",
+      "summary": "European Union implements AI Act, setting global standard for AI regulation.",
+      "summary_cn": "欧盟实施《人工智能法案》，为人工智能监管设定全球标准。",
+      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "source": "template",
+      "date": "2026-12-07"
     },
     {
       "category": "行业热点",
-      "title": "Time to Replace the Managers with AI?",
-      "title_cn": "是时候用人工智能取代经理了吗？",
-      "summary": "Time to Replace the Managers with AI?",
-      "summary_cn": "是时候用人工智能取代经理了吗？",
-      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "https://openexecutive.ai",
-      "source": "Hacker News",
-      "date": "2026-12-06"
+      "title": "AI Chip Market Competition Intensifies",
+      "title_cn": "人工智能芯片市场竞争加剧",
+      "summary": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
+      "summary_cn": "英伟达、AMD和英特尔通过推出新产品，在人工智能芯片市场展开激烈竞争。",
+      "comment": "新模型发布，效果先观望，按 token 计费的玩法，用得起吗？",
+      "url": "https://www.reuters.com/technology/artificial-intelligence/",
+      "source": "template",
+      "date": "2026-12-07"
     }
   ]
 }
