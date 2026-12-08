@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "ai-crypto-signals",
+      "title_cn": "ai-加密货币-信号",
+      "summary": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
+      "summary_cn": "适用于Windows的AI加密货币信号机器人。实时入场、止盈和止损，适用于比特币、以太坊和热门山寨币。可用作桌面应用程序或 Telegram 机器人。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "技术动态",
+      "title": "prompt-engineering-guide",
+      "title_cn": "提示词工程指南",
+      "summary": "Complete guide to prompt engineering — techniques, patterns, anti-patterns, and real-world examples for GPT-4, Claude, Gemini, and open-source LLMs",
+      "summary_cn": "提示工程完整指南——适用于GPT-4、Claude、Gemini和开源LLM的技术、模式、反模式和真实案例",
+      "comment": "开源阵营再下一城，光看参数没用，能跑起来、好不好用才是关键。",
+      "url": "https://github.com/AI-Prompt-Development/prompt-engineering-guide",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "AI论文",
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "title_cn": "EVATalk：使用经验变分自编码器进行准确且多样化的语音驱动 3D 面部动画合成",
+      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, a...",
+      "summary_cn": "语音驱动的 3D 面部动画是一个“一对多”的问题。语音在很大程度上决定了嘴唇的运动，而上脸部表情和头部姿态则可以自由变化。确定性方法无法建模这种一对多的映射。生成式方法可以做到这一点，但它们以唇形准确性换取样本多样性，...",
+      "comment": "开源大模型又添新成员，这次能否撼动闭源模型的地位？",
+      "url": "http://arxiv.org/abs/2612.11716v1",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "AI论文",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "title_cn": "PointSplatV2：基于查询的前馈 4D 高斯重建",
+      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input...",
+      "summary_cn": "即时动态重建对于实时空间计算和沉浸式应用至关重要，需要能够从自由视点稳定渲染的 4D 表示。现有的前馈方法通过预测与单个输入对齐的高斯表示来快速重建场景。...",
+      "comment": "商业化产品发布，先看定价策略，再决定要不要入坑。",
+      "url": "http://arxiv.org/abs/2612.11717v1",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "AI论文",
+      "title": "Action Decision Models for Computer Use",
+      "title_cn": "计算机使用的行动决策模型",
+      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing ac...",
+      "summary_cn": "选择一个看似合理的动作并不能保证在计算机使用任务上取得进展。我们引入了行动决策模型（ADM），该模型学习可重复用于测试时扩展和行动者改进的行动偏好。教师使用特权前瞻来比较相互竞争的行动的短期延续。...",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://arxiv.org/abs/2612.11711v1",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "新产品",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "title_cn": "Inco AI 希望使用 AI 代理（没错，您猜对了）来加速 AI 推理",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "summary_cn": "Inco是一家成立仅六个月的初创公司，刚刚筹集了4500万美元。该公司使用AI代理来使其他AI运行得更快、成本更低。但由于它所需的芯片价格昂贵，且其研究成果可供任何人免费使用，因此它寄望于其来之不易的工程诀窍能使其保持领先地位。",
+      "comment": "学术研究值不值，看实验设计和数据集，光看摘要都是纸上谈兵。",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "新产品",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "title_cn": "Instinct 与 DoorDash 合作，提供由派送员负责的派送服务",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "summary_cn": "想让人工智能为您点一份墨西哥卷饼吗？Instinct与DoorDash之间的新合作关系有望将餐饮外卖的自动化提升到一个新的水平。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch",
+      "date": "2026-12-07"
+    },
+    {
+      "category": "新产品",
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "title_cn": "Allstate首席执行官表示，大规模技术中断是“必要的”，并且是“有意的”",
+      "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+      "summary_cn": "在TechCrunch获得的内部视频中，Allstate的领导层讨论了安全威胁，但并未确认网络攻击。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "source": "TechCrunch",
+      "date": "2026-12-07"
+    },
+    {
+      "category": "行业热点",
+      "title": "AI Regulation Updates - EU AI Act Implementation",
+      "title_cn": "人工智能监管最新动态 - 《欧盟人工智能法案》实施",
+      "summary": "European Union implements AI Act, setting global standard for AI regulation.",
+      "summary_cn": "欧盟实施《人工智能法案》，为人工智能监管设定全球标准。",
+      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "source": "template",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "行业热点",
+      "title": "AI Chip Market Competition Intensifies",
+      "title_cn": "人工智能芯片市场竞争加剧",
+      "summary": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
+      "summary_cn": "英伟达、AMD和英特尔通过推出新产品，在人工智能芯片市场展开激烈竞争。",
+      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
+      "url": "https://www.reuters.com/technology/artificial-intelligence/",
+      "source": "template",
+      "date": "2026-12-08"
+    }
+  ]
+}
