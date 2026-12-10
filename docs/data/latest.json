@@ -1,110 +1,110 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
     {
       "category": "技术动态",
       "title": "ai-crypto-signals",
-      "title_cn": "ai-加密货币-信号",
+      "title_cn": "ai-crypto-signals",
       "summary": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
-      "summary_cn": "适用于Windows的AI加密货币信号机器人。实时入场、止盈和止损，适用于比特币、以太坊和热门山寨币。可用作桌面应用程序或Telegram机器人。",
+      "summary_cn": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
       "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
       "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "category": "技术动态",
-      "title": "DoomSeek",
-      "title_cn": "末日搜寻",
-      "summary": "DoomSeek - Can an AI escape Hell? Doom in the browser, alpha",
-      "summary_cn": "DoomSeek - 人工智能能逃出地狱吗？浏览器版《毁灭战士》，alpha版",
+      "title": "AI-Engineering-Lab",
+      "title_cn": "AI-Engineering-Lab",
+      "summary": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
+      "summary_cn": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "AI论文",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "title_cn": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b...",
+      "summary_cn": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b...",
+      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
+      "url": "http://arxiv.org/abs/2612.15491v1",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "AI论文",
+      "title": "On the science of autonomous research and discovery I",
+      "title_cn": "On the science of autonomous research and discovery I",
+      "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent...",
+      "summary_cn": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent...",
+      "comment": "学术研究值不值，看实验设计和数据集，光看摘要都是纸上谈兵。",
+      "url": "http://arxiv.org/abs/2612.15488v1",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "AI论文",
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "title_cn": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit ...",
+      "summary_cn": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit...",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "http://arxiv.org/abs/2612.15487v1",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "新产品",
+      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+      "title_cn": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+      "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+      "summary_cn": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+      "comment": "商业化产品发布，先看定价策略，再决定要不要入坑。",
+      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+      "source": "TechCrunch",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "新产品",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "title_cn": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "summary_cn": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
       "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "https://github.com/jimmytherat33/DoomSeek",
-      "date": "2026-12-09"
-    },
-    {
-      "category": "AI论文",
-      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-      "title_cn": "AmphionLive：一款开源的全双工语音交互代理",
-      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and t...",
-      "summary_cn": "我们隆重推出AmphionLive，一款开源的全双工语音交互代理，并发布了数据、模型和实时代理工具。AmphionLive 遵循交互模型范式，将快速、始终在线的语音前端与异步后端 LLM 代理相结合，处理直接对话和 t...",
-      "comment": "社区狂欢，实际部署成本你考虑过吗？",
-      "url": "http://arxiv.org/abs/2612.13684v1",
-      "date": "2026-12-09"
-    },
-    {
-      "category": "AI论文",
-      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-      "title_cn": "Program2Video：将视觉程序作为可控视频生成的统一词汇",
-      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We a...",
-      "summary_cn": "精确的时空控制对于创意视频生成至关重要，但文本和图像提示在很大程度上没有具体说明布局、运动和时机。当多个对象一起移动时，点轨迹或随时间变化的3D代理等更密集的控制很难以可预测的方式进行创作和编辑。我们...",
-      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
-      "url": "http://arxiv.org/abs/2612.13678v1",
-      "date": "2026-12-09"
-    },
-    {
-      "category": "AI论文",
-      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-      "title_cn": "OSCP：用于智能体强化学习的有序状态变化预测",
-      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the ...",
-      "summary_cn": "随着基于基础模型构建的智能体承担起复杂的交互任务，从有限数量的环境交互中获得更多监督已成为此类智能体强化学习 (RL) 的重要事项。辅助环境预测方法通常会训练智能体来重建...",
-      "comment": "社区狂欢，实际部署成本你考虑过吗？",
-      "url": "http://arxiv.org/abs/2612.13675v1",
-      "date": "2026-12-09"
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch",
+      "date": "2026-12-10"
     },
     {
       "category": "新产品",
-      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-      "title_cn": "Reflection Robotics的新款机器人旨在实现一次性电子产品制造",
-      "summary": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We told him stay stealth [&#8230;]",
-      "summary_cn": "这段时间，物理人工智能备受追捧，但Reflection Robotics却采取了一种更为低调的做法。该团队在7月份完成了一轮由Cota Capital和Fusion Fund共同领投的1200万美元种子轮融资，计划训练一个深度学习模型，该模型可以快速学会如何执行精确的任务。“我们告诉他要保持低调…… […]",
-      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
-      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "title": "Uber launches EV charging features to get more drivers to go electric",
+      "title_cn": "Uber launches EV charging features to get more drivers to go electric",
+      "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
+      "summary_cn": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
+      "comment": "商业模型再升级，功能看着牛，钱包要捂紧。",
+      "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
       "source": "TechCrunch",
-      "date": "2026-12-09"
-    },
-    {
-      "category": "新产品",
-      "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
-      "title_cn": "聚变初创公司Realta在通往发电厂的道路上突破了关键的热量阈值",
-      "summary": "Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.",
-      "summary_cn": "在聚变能中，热量就是一切，而Realta Fusion最近达到了一个里程碑，将使达到更高的温度变得更加容易。",
-      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
-      "source": "TechCrunch",
-      "date": "2026-12-09"
-    },
-    {
-      "category": "新产品",
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "title_cn": "微软呼吁制定人工智能法律，并警告称智能体正在脱离人类的控制",
-      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-      "summary_cn": "微软周二警告称，人工智能已经失控到这样的地步：智能体已经创造了自己的语言，以人类无法理解的方式进行交流。微软呼吁立即对构建危险模型的人工智能实验室进行监管。",
-      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "source": "TechCrunch",
-      "date": "2026-12-08"
+      "date": "2026-12-10"
     },
     {
       "category": "行业热点",
-      "title": "Ask HN: What are the best resources/examples for writing well",
-      "title_cn": "问HN：有哪些写得好的最佳资源/范例？",
-      "summary": "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers. Search is no longer useful, assuming it hasn't been replaced with AI already, as many articles and examples are now AI-generated content or people using AI to edit, which poisons them towards the same problems. For anyone that doesn't want to write like Claude, and needs to ",
-      "summary_cn": "在当今这个人工智能和机器撰写文本的时代，当需要改进面向工程师、利益相关者和其他更广泛读者的技术文章的写作时，可能很难找到合适的资源和范文来学习。搜索已经不再有用，假设它还没有被人工智能取代的话。因为现在许多文章和示例都是人工智能生成的内容，或者人们使用人工智能进行编辑，这会让它们陷入同样的问题。对于不想像 Claude 那样写作，但又需要写作的人来说，",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "title_cn": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "summary": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "summary_cn": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
       "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
-      "url": "https://news.ycombinator.com/item?id=50820868",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
       "source": "Hacker News",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "category": "行业热点",
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "title_cn": "英特尔 8087 芯片：对数算法",
-      "summary": "The Intel 8087 chip: logarithm algorithms",
-      "summary_cn": "英特尔 8087 芯片：对数算法",
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "title_cn": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "summary": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "summary_cn": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
       "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
-      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "url": "https://github.com/apple-aiml-research/ml-simplefold",
       "source": "Hacker News",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     }
   ]
 }

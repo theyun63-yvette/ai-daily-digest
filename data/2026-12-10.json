@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "ai-crypto-signals",
+      "title_cn": "ai-crypto-signals",
+      "summary": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
+      "summary_cn": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "技术动态",
+      "title": "AI-Engineering-Lab",
+      "title_cn": "AI-Engineering-Lab",
+      "summary": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
+      "summary_cn": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "AI论文",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "title_cn": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b...",
+      "summary_cn": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b...",
+      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
+      "url": "http://arxiv.org/abs/2612.15491v1",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "AI论文",
+      "title": "On the science of autonomous research and discovery I",
+      "title_cn": "On the science of autonomous research and discovery I",
+      "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent...",
+      "summary_cn": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent...",
+      "comment": "学术研究值不值，看实验设计和数据集，光看摘要都是纸上谈兵。",
+      "url": "http://arxiv.org/abs/2612.15488v1",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "AI论文",
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "title_cn": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit ...",
+      "summary_cn": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit...",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "http://arxiv.org/abs/2612.15487v1",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "新产品",
+      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+      "title_cn": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+      "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+      "summary_cn": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+      "comment": "商业化产品发布，先看定价策略，再决定要不要入坑。",
+      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+      "source": "TechCrunch",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "新产品",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "title_cn": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "summary_cn": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "新产品",
+      "title": "Uber launches EV charging features to get more drivers to go electric",
+      "title_cn": "Uber launches EV charging features to get more drivers to go electric",
+      "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
+      "summary_cn": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
+      "comment": "商业模型再升级，功能看着牛，钱包要捂紧。",
+      "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
+      "source": "TechCrunch",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "行业热点",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "title_cn": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "summary": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "summary_cn": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "source": "Hacker News",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "行业热点",
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "title_cn": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "summary": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "summary_cn": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "source": "Hacker News",
+      "date": "2026-12-10"
+    }
+  ]
+}
