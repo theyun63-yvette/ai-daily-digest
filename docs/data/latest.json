@@ -1,110 +1,110 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "items": [
     {
       "category": "技术动态",
       "title": "ai-crypto-signals",
-      "title_cn": "ai-crypto-signals",
+      "title_cn": "ai-加密货币-信号",
       "summary": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
-      "summary_cn": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
-      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "summary_cn": "适用于Windows的AI加密货币信号机器人。实时入场、止盈和止损，适用于比特币、以太坊和热门山寨币。可用作桌面应用程序或Telegram机器人。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
       "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
       "category": "技术动态",
       "title": "AI-Engineering-Lab",
-      "title_cn": "AI-Engineering-Lab",
+      "title_cn": "人工智能工程实验室",
       "summary": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
-      "summary_cn": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
+      "summary_cn": "AI 工程实验室收集了用于学习 LLM、RAG 和真实世界 AI 代理的教程和示例项目。",
       "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
       "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
       "category": "AI论文",
-      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-      "title_cn": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b...",
-      "summary_cn": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b...",
-      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
-      "url": "http://arxiv.org/abs/2612.15491v1",
-      "date": "2026-12-10"
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "title_cn": "MI-MMSearch：多模态智能体搜索的多图像视觉中心基准",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re...",
+      "summary_cn": "多模态大语言模型（MLLM）现在能够利用外部搜索工具进行视觉问答。然而，现有的多模态深度研究系统仍表现出浅层的多模态推理能力。当前的基准通常依赖于单张图像，然后进行检索和重...",
+      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
+      "url": "http://arxiv.org/abs/2612.17347v1",
+      "date": "2026-12-11"
     },
     {
       "category": "AI论文",
-      "title": "On the science of autonomous research and discovery I",
-      "title_cn": "On the science of autonomous research and discovery I",
-      "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent...",
-      "summary_cn": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent...",
-      "comment": "学术研究值不值，看实验设计和数据集，光看摘要都是纸上谈兵。",
-      "url": "http://arxiv.org/abs/2612.15488v1",
-      "date": "2026-12-10"
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "title_cn": "使用点跟踪进行智能视频动态编辑",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and v...",
+      "summary_cn": "许多视频编辑改变的是发生的事情，而不是事物看起来的样子：传球应该传到另一名球员那里，或者球应该击倒全部十个瓶子。此类动作编辑必须改变动作及其所导致的事件，同时保持视频的其余部分不变。然而，现有的基于指令的编辑器和视频编辑器...",
+      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "url": "http://arxiv.org/abs/2612.17336v1",
+      "date": "2026-12-11"
     },
     {
       "category": "AI论文",
-      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-      "title_cn": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit ...",
-      "summary_cn": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit...",
-      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
-      "url": "http://arxiv.org/abs/2612.15487v1",
-      "date": "2026-12-10"
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "title_cn": "迷你前沿实验室：代理能否从零开始自动化人工智能研究并训练语言模型？",
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-F...",
+      "summary_cn": "人工智能系统越来越有能力构建自己的“后代”，将递归自我改进（RSI）从一个概念转变为一种可衡量的能力。然而，大多数现有的 RSI 基准仅涵盖有限的设置，重点关注小型模型和有限的 GPU 访问。我们推出了Mini-F...",
+      "comment": "开源阵营再下一城，光看参数没用，能跑起来、好不好用才是关键。",
+      "url": "http://arxiv.org/abs/2612.17333v1",
+      "date": "2026-12-11"
     },
     {
       "category": "新产品",
-      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
-      "title_cn": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
-      "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
-      "summary_cn": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
-      "comment": "商业化产品发布，先看定价策略，再决定要不要入坑。",
-      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
-      "source": "TechCrunch",
-      "date": "2026-12-10"
-    },
-    {
-      "category": "新产品",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "title_cn": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-      "summary_cn": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "title_cn": "AI 代理 Instinct 在 WhatsApp 下架前推出自有应用程序",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "summary_cn": "Instinct并不是唯一一款被WhatsApp下架的AI代理；Twin等初创公司的产品也同样被下架。",
       "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
       "source": "TechCrunch",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
       "category": "新产品",
-      "title": "Uber launches EV charging features to get more drivers to go electric",
-      "title_cn": "Uber launches EV charging features to get more drivers to go electric",
-      "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
-      "summary_cn": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
-      "comment": "商业模型再升级，功能看着牛，钱包要捂紧。",
-      "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "title_cn": "前特种部队成员创办的公司筹集了2450万美元，旨在将军事战术应用于灾害应对",
+      "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+      "summary_cn": "Prime Minute是一家由退伍军人部分运营的初创公司，他们希望通过从高空投掷自导式水罐或泡沫罐来扑灭尚处于小规模的野火。",
+      "comment": "监管落地对行业是双刃剑，合规成本飙升，小玩家可能被挤出市场。",
+      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
       "source": "TechCrunch",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
-      "category": "行业热点",
-      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-      "title_cn": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-      "summary": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-      "summary_cn": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
-      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-      "source": "Hacker News",
-      "date": "2026-12-10"
-    },
-    {
-      "category": "行业热点",
-      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-      "title_cn": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-      "summary": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-      "summary_cn": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "category": "新产品",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "title_cn": "英伟达的股价完全回吐了黄仁勋效应带来的涨幅",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "summary_cn": "11 月 23 日，黄仁勋受到了英雄般的礼遇。不到三周后，英伟达的股价几乎回吐了当时带来的所有涨幅。",
       "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
-      "url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch",
+      "date": "2026-12-11"
+    },
+    {
+      "category": "行业热点",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "title_cn": "Dario Amodei 想通过《TRACE 法案》摧毁开源大语言模型？",
+      "summary": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "summary_cn": "Dario Amodei 想通过《TRACE 法案》摧毁开源大语言模型？",
+      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "source": "Hacker News",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
+    },
+    {
+      "category": "行业热点",
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "title_cn": "哎呀，我们都依赖微软，结果又栽了跟头。",
+      "summary": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "summary_cn": "哎呀，我们都依赖微软，结果又栽了跟头。",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "source": "Hacker News",
+      "date": "2026-12-11"
     }
   ]
 }
