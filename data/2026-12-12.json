@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "AI-Engineering-Lab",
+      "title_cn": "人工智能工程实验室",
+      "summary": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
+      "summary_cn": "AI 工程实验室收集了用于学习 LLM、RAG 和真实世界 AI 代理的教程和示例项目。",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "技术动态",
+      "title": "AI-Engineering-Workshop",
+      "title_cn": "人工智能工程研讨会",
+      "summary": "AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.",
+      "summary_cn": "AI 工程工作坊汇集了涵盖 LLM、RAG、MCP 和 AI 代理的动手教程和项目。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "AI论文",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "title_cn": "MI-MMSearch：多模态智能体搜索的多图像视觉中心基准",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re...",
+      "summary_cn": "多模态大语言模型（MLLM）现在能够利用外部搜索工具来回答视觉问题。然而，现有的多模态深度研究系统仍表现出浅层的多模态推理能力。当前的基准通常依赖于单张图像，然后进行检索和重构。...",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://arxiv.org/abs/2612.17347v1",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "AI论文",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "title_cn": "使用点跟踪进行智能视频动态编辑",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and v...",
+      "summary_cn": "许多视频编辑改变的是发生的事情，而不是事物看起来的样子：传球应该传到另一名球员那里，或者球应该击倒全部十个瓶子。此类动作编辑必须改变动作及其所导致的事件，同时保持视频的其余部分不变。然而，现有的基于指令的编辑器和v...",
+      "comment": "监管落地对行业是双刃剑，合规成本飙升，小玩家可能被挤出市场。",
+      "url": "http://arxiv.org/abs/2612.17336v1",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "AI论文",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "title_cn": "Mini-Frontier-Lab：代理是否能够自动化人工智能研究并从零开始训练语言模型？",
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-F...",
+      "summary_cn": "人工智能系统越来越有能力构建自己的“继任者”，将递归自我改进（RSI）从一个想法转变为一种可衡量的能力。然而，大多数现有的RSI基准仅涵盖有限的设置，重点关注小型模型和有限的GPU访问。我们推出了Mini-F...",
+      "comment": "开源大模型又添新成员，这次能否撼动闭源模型的地位？",
+      "url": "http://arxiv.org/abs/2612.17333v1",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "新产品",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "title_cn": "SpaceX 正在其数据中心周围建造一道 64 英尺高的墙。这能阻止投诉吗？",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "summary_cn": "SpaceX 的 Colossus 数据中心曾被起诉，称其造成噪音扰民。也许建一堵墙就能解决问题？",
+      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch",
+      "date": "2026-12-11"
+    },
+    {
+      "category": "新产品",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "title_cn": "Anthropic联合创始人汤姆·布朗（Tom Brown）正在让孩子们分享人工智能热潮的红利",
+      "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+      "summary_cn": "从2022年至2026年出生的每个美国孩子都将获得Anthropic的股份，这要归功于其创始人之一。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "source": "TechCrunch",
+      "date": "2026-12-11"
+    },
+    {
+      "category": "新产品",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "title_cn": "受SpaceX启发的热泵初创公司筹集3.2亿美元用于数据中心冷却",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "summary_cn": "Karman声称，其HPU能够输送10兆瓦的热量，可以替代五台传统制冷机，同时耗电量减少10%。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source": "TechCrunch",
+      "date": "2026-12-11"
+    },
+    {
+      "category": "行业热点",
+      "title": "What are your favorite niche books?",
+      "title_cn": "您最喜欢的小众书籍有哪些？",
+      "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the ones above are Pan by Knut Hamsun - fiction/philosohy Emilia Galotti - Play/fiction Main criteria is overlooked and extremely interesting.",
+      "summary_cn": "在任何领域，这都可能是一门学科的学习（例如，阿西莫夫的《化学简史》），也可能只是普通小说（莱辛的《恩斯特与法尔克》）。除了上述作品外，我喜欢的还有克努特·汉姆生的《潘》——小说/哲学；《埃米莉亚·加洛蒂》——戏剧/小说。主要标准是作品被忽视且极具趣味性。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "source": "Hacker News",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "行业热点",
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "title_cn": "在MLPerf存储方面，LakeFS的表现优于Mountpoint for Amazon S3",
+      "summary": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "summary_cn": "在MLPerf存储方面，LakeFS的表现优于Mountpoint for Amazon S3",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "source": "Hacker News",
+      "date": "2026-12-12"
+    }
+  ]
+}
