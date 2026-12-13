@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "AI-Engineering-Lab",
+      "title_cn": "人工智能工程实验室",
+      "summary": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
+      "summary_cn": "AI 工程实验室收集了用于学习 LLM、RAG 和真实世界 AI 代理的教程和示例项目。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "技术动态",
+      "title": "AI-Engineering-Workshop",
+      "title_cn": "人工智能工程研讨会",
+      "summary": "AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.",
+      "summary_cn": "AI 工程研讨会汇集了涵盖 LLM、RAG、MCP 和 AI 代理的动手教程和项目。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "AI论文",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "title_cn": "MI-MMSearch：面向多模态智能体搜索的多图像视觉中心基准",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re...",
+      "summary_cn": "多模态大语言模型（MLLM）现在能够利用外部搜索工具进行视觉问答。然而，现有的多模态深度研究系统仍表现出浅层的多模态推理能力。当前的基准通常依赖于单张图像，然后进行检索和重排。...",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "http://arxiv.org/abs/2612.17347v1",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "AI论文",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "title_cn": "使用点跟踪进行代理视频动态编辑",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and v...",
+      "summary_cn": "许多视频编辑改变的是发生的事情，而不是事物看起来的样子：传球应该传到另一名球员那里，或者球应该击倒全部十个瓶子。此类动作编辑必须改变动作及其所导致的事件，同时保持视频的其余部分不变。然而，现有的基于指令的编辑器和视频编辑软件...",
+      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
+      "url": "http://arxiv.org/abs/2612.17336v1",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "AI论文",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "title_cn": "迷你前沿实验室：代理能否从零开始自动化人工智能研究并训练语言模型？",
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-F...",
+      "summary_cn": "人工智能系统越来越有能力构建自己的后继系统，将递归自我改进（RSI）从一个概念转变为一种可衡量的能力。然而，大多数现有的RSI基准仅涵盖有限的设置，重点关注小型模型和有限的GPU访问。我们推出了Mini-F...",
+      "comment": "开源大模型又添新成员，这次能否撼动闭源模型的地位？",
+      "url": "http://arxiv.org/abs/2612.17333v1",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "新产品",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "title_cn": "OpenAI和Anthropic的前安全内部人士向立法者求助，以期遏制其前雇主",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "summary_cn": "OpenAI和Anthropic的前安全员工正在推动立法，以放缓尖端人工智能的发展，他们表示担心实验室内部的竞争压力会削弱确保人工智能安全的努力。",
+      "comment": "监管落地对行业是双刃剑，合规成本飙升，小玩家可能被挤出市场。",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "新产品",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "title_cn": "据报道，OpenAI的收入大幅放缓",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "summary_cn": "据报道，OpenAI 在 11 月份未能实现大部分收入目标。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "新产品",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "title_cn": "SpaceX 正在其数据中心周围建造一道 64 英尺高的围墙。这能阻止投诉吗？",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "summary_cn": "SpaceX 的 Colossus 数据中心曾被起诉，称其造成噪音扰民。也许建一堵墙就能解决问题？",
+      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch",
+      "date": "2026-12-11"
+    },
+    {
+      "category": "行业热点",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "title_cn": "Home Assistant 2026.12.2 中的关键安全更新",
+      "summary": "https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v...",
+      "summary_cn": "https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v……",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "source": "Hacker News",
+      "date": "2026-12-12"
+    }
+  ]
+}
