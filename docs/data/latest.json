@@ -1,110 +1,110 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "items": [
+    {
+      "category": "技术动态",
+      "title": "nostrface",
+      "title_cn": "nostrface",
+      "summary": "Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2",
+      "summary_cn": "基于Nostr + BitTorrent v1+v2的不可审查开放权重AI模型和数据集存档",
+      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
+      "url": "https://github.com/nostrface/nostrface",
+      "date": "2026-12-15"
+    },
     {
       "category": "技术动态",
       "title": "AI-Engineering-Lab",
       "title_cn": "人工智能工程实验室",
       "summary": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
       "summary_cn": "AI 工程实验室收集了用于学习 LLM、RAG 和真实世界 AI 代理的教程和示例项目。",
-      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
       "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
-      "date": "2026-12-14"
-    },
-    {
-      "category": "技术动态",
-      "title": "AI-Engineering-Workshop",
-      "title_cn": "人工智能工程研讨会",
-      "summary": "AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.",
-      "summary_cn": "AI 工程工作坊汇集了涵盖 LLM、RAG、MCP 和 AI 代理的动手教程和项目。",
-      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
-      "date": "2026-12-14"
+      "date": "2026-12-15"
     },
     {
       "category": "AI论文",
-      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
-      "title_cn": "SCHetch：用于从图像中进行可验证 PCB 原理图重建的 VLM 对标",
-      "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic ...",
-      "summary_cn": "视觉-语言模型（VLM）在视觉理解方面取得了令人鼓舞的进展，但它们在理解复杂视觉产物和构建实用工程设计方面的能力仍有待深入探索。我们推出了 SCHetch，这是一个用于可验证印刷电路板 (PCB) 原理图的基准。...",
+      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+      "title_cn": "AtomHarness：原子级驾驭，实现高效的智能体机器人",
+      "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. Ho...",
+      "summary_cn": "智能体机器人已在机器人操纵领域迅速崭露头角。LLM 代理通过工具感知场景，并使用分析基元控制机械臂，通常还会使用冻结的视觉-语言-动作模型（VLA）作为另一个基元。在端到端策略不适用的情况下，此类系统表现出很强的鲁棒性。...",
+      "comment": "开源阵营再下一城，光看参数没用，能跑起来、好不好用才是关键。",
+      "url": "http://arxiv.org/abs/2612.22959v1",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "AI论文",
+      "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+      "title_cn": "无声补全：语言模型如何处理未明示的物理前提",
+      "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language m...",
+      "summary_cn": "物理学问题通常不会明示标准的理想化假设，例如无摩擦斜面或均匀杆，求解者只需按照惯例填写即可与参考答案相匹配。最终答案评分无法看到这种选择。我们研究了这种在四种前沿语言模型中的无声补全。...",
       "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
-      "url": "http://arxiv.org/abs/2612.19037v1",
-      "date": "2026-12-14"
+      "url": "http://arxiv.org/abs/2612.22952v1",
+      "date": "2026-12-15"
     },
     {
       "category": "AI论文",
-      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-      "title_cn": "PLAMI：用于长时域操作的高效机器人代理",
-      "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these...",
-      "summary_cn": "视觉-语言-行动模型（VLA）能够高效地执行行动，但在长程推理和故障恢复方面仍然存在局限性。通用型智能体提供互补的推理和适应能力，但直接控制机器人会产生大量推理开销。将这些...",
-      "comment": "开源大模型又添新成员，这次能否撼动闭源模型的地位？",
-      "url": "http://arxiv.org/abs/2612.19034v1",
-      "date": "2026-12-14"
-    },
-    {
-      "category": "AI论文",
-      "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
-      "title_cn": "超越合规：多智能体系统中的规范内化",
-      "summary": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanction...",
-      "summary_cn": "多主体系统中的社会规范规定了预期行为，而制裁则促进对这些规范的遵守。然而，在强制执行下的遵守并不意味着内化。当代理人在强制执行停止后继续遵守某项规范时，该规范即被内化。我们想知道是否以及在何种制裁下，...",
-      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "http://arxiv.org/abs/2612.19031v1",
-      "date": "2026-12-14"
-    },
-    {
-      "category": "新产品",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "title_cn": "2027年，苹果可能会推出智能眼镜和多款iPhone",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "summary_cn": "苹果将以一系列新产品来庆祝iPhone问世20周年。",
-      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "source": "TechCrunch",
-      "date": "2026-12-13"
-    },
-    {
-      "category": "新产品",
-      "title": "Claude users’ biggest request is AI safety",
-      "title_cn": "Claude用户最迫切的需求是人工智能安全性",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "summary_cn": "Anthropic 向 490,074 名 Claude 和 Claude Code 用户询问了人工智能如何影响他们的生活，以及他们对公司的期望。",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "title_cn": "即时世界：一个随您所至而不断发展的代理世界模型",
+      "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state...",
+      "summary_cn": "我们的目标是打造一个并非预先设计好的世界，而是随着用户的行动而不断发展。这样一个即时世界必须在用户到达之前创建新的区域，对交互做出响应，并在当前视野之外不断演进。视频模型可以生成逼真的细节，但不会保留明确的世界状态...",
       "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "source": "TechCrunch",
-      "date": "2026-12-13"
+      "url": "http://arxiv.org/abs/2612.22951v1",
+      "date": "2026-12-15"
     },
     {
       "category": "新产品",
-      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-      "title_cn": "曾协助破获Megaspeed案的低调华盛顿特区团队表示，这“只是冰山一角”",
-      "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
-      "summary_cn": "一个由60人组成的华盛顿特区团队帮助揭开了Megaspeed的内幕，该团队的负责人将团队运作得像一家初创公司，他表示，芯片走私问题比人们想象的要严重得多。",
-      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
-      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+      "title": "AI agents are running into a busywork problem",
+      "title_cn": "人工智能代理正面临着无用功的问题",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "summary_cn": "人工智能代理集群已经完成了令人难以置信的工作，但很难判断它们实际完成了多少工作。",
+      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
       "source": "TechCrunch",
-      "date": "2026-12-13"
+      "date": "2026-12-15"
     },
     {
-      "category": "行业热点",
-      "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
-      "title_cn": "Show HN：一款用于SKILL.md的开源linter，其中每条规则都引用了文档",
-      "summary": "Agent skills (SKILL.md for Claude Code, Codex, Cursor) have a loose format and nothing checks them. This is an MIT linter with 61 rules, and each one quotes the spec or vendor docs it's based on. Try it: npx -p @skillland/validator skillland check ./my-skill. I ran it on 4k+ popular skills: 1k+ never say when to use them, and 100+ pipe a download into a shell. Which rules look wrong to you?",
-      "summary_cn": "Agent技能（Claude Code、Codex、Cursor的SKILL.md）的格式较为宽松，且没有任何检查机制。这是一个包含 61 条规则的 MIT linter，每条规则都引用了其所基于的规范或供应商文档。不妨试试：npx -p @skillland/validator skillland check ./my-skill。我用它对 4000 多项热门技能进行了检查：1000 多项技能从未说明何时使用，100 多项技能将下载内容通过管道传送到 shell。您觉得哪些规则看起来不对？",
-      "comment": "开源大模型又添新成员，这次能否撼动闭源模型的地位？",
-      "url": "https://github.com/skillland-io/skill-validator",
-      "source": "Hacker News",
-      "date": "2026-12-14"
-    },
-    {
-      "category": "行业热点",
-      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "title_cn": "Radio ga ga 用模拟刻度盘和电子墨水显示屏取代屏幕，用于 AI 音频",
-      "summary": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "summary_cn": "Radio ga ga 用模拟刻度盘和电子墨水显示屏取代屏幕，用于 AI 音频",
+      "category": "新产品",
+      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "title_cn": "由于Stripe没有上市的迹象，红杉资本新设立了一只专门投资Stripe的大型基金",
+      "summary": "The fund will value Stripe at $159 billion.",
+      "summary_cn": "该基金将对 Stripe 的估值为 1590 亿美元。",
       "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+      "source": "TechCrunch",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "新产品",
+      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "title_cn": "通用汽车的首席执行官继任计划正受到人工智能、自动驾驶和机器人技术的塑造",
+      "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to Chair and CEO Mary Barra.",
+      "summary_cn": "自动驾驶汽车行业的先驱斯特林·安德森（Sterling Anderson）已晋升为总裁，将直接向董事长兼首席执行官玛丽·博拉（Mary Barra）汇报工作。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+      "source": "TechCrunch",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "行业热点",
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "title_cn": "向HN提问：您是否在使用同事的Vibecode工具？",
+      "summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the case. On my team alone we probably have 10 different little tools but everyone seems to only uses their ",
+      "summary_cn": "我可能不是唯一一个看过很多vibecoded内部工具演示的人，这些工具用于自动化某些重复性工作流程等……每个演示的结尾都是“您可以在这里下载”。但我注意到的一点是，似乎每个人都在制作工具，但没有人使用别人的工具。我只是想知道还有其他人注意到这一点吗？我不太清楚为什么会这样。仅在我的团队中，我们可能就有10个不同的实用小工具，但每个人似乎都只使用自己的工具。",
+      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "url": "https://news.ycombinator.com/item?id=50908326",
       "source": "Hacker News",
-      "date": "2026-12-14"
+      "date": "2026-12-15"
+    },
+    {
+      "category": "行业热点",
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "title_cn": "ChatGPT：聊天、工作和 Codex 现在共享使用限制",
+      "summary": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "summary_cn": "ChatGPT：聊天、工作和 Codex 现在共享使用限制",
+      "comment": "开源阵营再下一城，光看参数没用，能跑起来、好不好用才是关键。",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "Hacker News",
+      "date": "2026-12-15"
     }
   ]
 }
