@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "nostrface",
+      "title_cn": "诺斯特脸",
+      "summary": "Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2",
+      "summary_cn": "基于Nostr + BitTorrent v1+v2的不可审查开放权重AI模型和数据集存档",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "https://github.com/nostrface/nostrface",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "技术动态",
+      "title": "vkllm",
+      "title_cn": "维克勒姆",
+      "summary": "Zero-dependency C11 Vulkan LLM inference engine",
+      "summary_cn": "零依赖 C11 Vulkan LLM 推理引擎",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://github.com/Topurrra/vkllm",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "AI论文",
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "title_cn": "ReSight：用于视频对象分割的代理跟踪",
+      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr...",
+      "summary_cn": "参照式视频对象分割旨在对整个视频中由句子描述的对象进行分割和跟踪。跟踪器必须在目标运动、消失以及与类似物体发生交互的过程中保持目标的身份，因为错误的关联可能会持续多个帧。我们...",
+      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "url": "http://arxiv.org/abs/2612.25148v1",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "AI论文",
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "title_cn": "PokeBot：通过手机和戳动即可获得物理就绪的数字孪生",
+      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phon...",
+      "summary_cn": "用于真实世界到模拟（real2sim）的视觉重建工具可以恢复物体的形状，但仅凭外观并不能唯一地确定摩擦力或质量分布等相互作用的物理属性。我们推出了 PokeBot，这是一个价格低廉且易于使用的框架，它能够将人类驱动的戳击转化为力读数和单音。...",
+      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "url": "http://arxiv.org/abs/2612.25144v1",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "AI论文",
+      "title": "The Case for Machine Cognition",
+      "title_cn": "机器认知的案例",
+      "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with ...",
+      "summary_cn": "如今，经过学习的人工系统所展现的能力值得用认知术语来描述（类比、规划、明显的心理理论），同时也会出现人类或动物绝不会出现的失误。对这些系统的研究涵盖机器学习、心理学、神经科学、语言学和哲学，每个领域都有...",
+      "comment": "监管落地对行业是双刃剑，合规成本飙升，小玩家可能被挤出市场。",
+      "url": "http://arxiv.org/abs/2612.25135v1",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "新产品",
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "title_cn": "Vanta裁员16%，首席执行官表示公司随着规模的扩大变得更加迟缓",
+      "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+      "summary_cn": "Vanta 表示，随着公司员工人数翻番，其并未看到预期的收入增长。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+      "source": "TechCrunch",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "新产品",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "title_cn": "Meta 在迫使 Instinct 退出 WhatsApp 后将 Muse 带入印度市场",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "summary_cn": "Muse应用程序在印度上线时仅适用于iOS系统",
+      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "新产品",
+      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "title_cn": "三名前红杉资本投资者筹集3.35亿美元，对印度创业者进行20笔投资",
+      "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+      "summary_cn": "该风险投资公司旨在为印度创业者提供500万美元至3000万美元不等的首轮投资。",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      "source": "TechCrunch",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "行业热点",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "title_cn": "在“停止培训放射科医生”10年后，人工智能在81%-93%的完整CT报告中表现不佳",
+      "summary": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "summary_cn": "在“停止培训放射科医生”10年后，人工智能在81%-93%的完整CT报告中表现不佳",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "source": "Hacker News",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "行业热点",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "title_cn": "全新DeepSeek Flash在Artificial Analysis编码代理指数中得分提高了12分",
+      "summary": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "summary_cn": "全新DeepSeek Flash在Artificial Analysis编码代理指数中得分提高了12分",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "source": "Hacker News",
+      "date": "2026-12-16"
+    }
+  ]
+}
