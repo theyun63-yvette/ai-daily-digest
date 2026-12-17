@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
       "category": "技术动态",
       "title": "nostrface",
       "title_cn": "诺斯特脸",
       "summary": "Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2",
-      "summary_cn": "基于Nostr + BitTorrent v1+v2的不可审查开放权重AI模型和数据集存档",
-      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "summary_cn": "基于Nostr + BitTorrent v1+v2的不可审查的开放权重AI模型和数据集存档",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
       "url": "https://github.com/nostrface/nostrface",
-      "date": "2026-12-16"
+      "date": "2026-12-17"
     },
     {
       "category": "技术动态",
@@ -17,92 +17,92 @@
       "title_cn": "维克勒姆",
       "summary": "Zero-dependency C11 Vulkan LLM inference engine",
       "summary_cn": "零依赖 C11 Vulkan LLM 推理引擎",
-      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
       "url": "https://github.com/Topurrra/vkllm",
-      "date": "2026-12-16"
+      "date": "2026-12-17"
     },
     {
       "category": "AI论文",
-      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-      "title_cn": "ReSight：用于视频对象分割的代理跟踪",
-      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr...",
-      "summary_cn": "参照式视频对象分割旨在对整个视频中由句子描述的对象进行分割和跟踪。跟踪器必须在目标运动、消失以及与类似物体发生交互的过程中保持目标的身份，因为错误的关联可能会持续多个帧。我们...",
-      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
-      "url": "http://arxiv.org/abs/2612.25148v1",
-      "date": "2026-12-16"
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "title_cn": "噪声潜在语义的重要性：拓展变分自编码器（VAE）在多模态合成方面的重构-扩散性前沿",
+      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the ...",
+      "summary_cn": "变分自编码器（VAE）是潜在扩散模型的核心组成部分，人们普遍认为它存在重建-可扩散性困境。最近的研究表明，将其干净的潜在变量与预训练的表示对齐可以缓解这种矛盾。我们进一步认为，改善...",
+      "comment": "开源阵营再下一城，光看参数没用，能跑起来、好不好用才是关键。",
+      "url": "http://arxiv.org/abs/2612.27231v1",
+      "date": "2026-12-17"
     },
     {
       "category": "AI论文",
-      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
-      "title_cn": "PokeBot：通过手机和戳动即可获得物理就绪的数字孪生",
-      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phon...",
-      "summary_cn": "用于真实世界到模拟（real2sim）的视觉重建工具可以恢复物体的形状，但仅凭外观并不能唯一地确定摩擦力或质量分布等相互作用的物理属性。我们推出了 PokeBot，这是一个价格低廉且易于使用的框架，它能够将人类驱动的戳击转化为力读数和单音。...",
-      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
-      "url": "http://arxiv.org/abs/2612.25144v1",
-      "date": "2026-12-16"
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "title_cn": "通过扰动权重对语言模型进行采样",
+      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect dra...",
+      "summary_cn": "语言模型的采样不必仅在标记空间中进行。它们也可以在权重空间中进行采样。从语言模型中采样通常意味着从其输出分布中抽取token，而权重保持不变。我们反其道而行之：我们扰动模型的权重，实际上是……...",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://arxiv.org/abs/2612.27227v1",
+      "date": "2026-12-17"
     },
     {
       "category": "AI论文",
-      "title": "The Case for Machine Cognition",
-      "title_cn": "机器认知的案例",
-      "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with ...",
-      "summary_cn": "如今，经过学习的人工系统所展现的能力值得用认知术语来描述（类比、规划、明显的心理理论），同时也会出现人类或动物绝不会出现的失误。对这些系统的研究涵盖机器学习、心理学、神经科学、语言学和哲学，每个领域都有...",
-      "comment": "监管落地对行业是双刃剑，合规成本飙升，小玩家可能被挤出市场。",
-      "url": "http://arxiv.org/abs/2612.25135v1",
-      "date": "2026-12-16"
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "title_cn": "MOSAIC：对后期绑定的机器人操作进行基准测试",
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a t...",
+      "summary_cn": "人类在经历日常事件时，往往不知道以后的请求会需要哪些细节。受此启发，我们提出了后期绑定操作，即机器人先收集经验，然后再接收任务指令。在这种情况下，仅有当前观察是不够的，只有t...",
+      "comment": "跑分赢了，实际用起来怎么样？用户体感比数字更重要。",
+      "url": "http://arxiv.org/abs/2612.27226v1",
+      "date": "2026-12-17"
     },
     {
       "category": "新产品",
-      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-      "title_cn": "Vanta裁员16%，首席执行官表示公司随着规模的扩大变得更加迟缓",
-      "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
-      "summary_cn": "Vanta 表示，随着公司员工人数翻番，其并未看到预期的收入增长。",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "title_cn": "Higgsfield如何围绕AI视频打造快速发展的业务",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "summary_cn": "Higgsfield的联合创始人解释了是什么推动了这家AI视频初创企业的快速发展，以及它如何力求在竞争中保持领先。",
+      "comment": "商业化产品发布，先看定价策略，再决定要不要入坑。",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "新产品",
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "title_cn": "苹果的Vision Pro在自家零售员工看来“感觉像是一款死掉的产品”",
+      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "summary_cn": "在苹果的 269 家门店中，只有 3 家还在费心备货 Vision Pro。",
       "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
       "source": "TechCrunch",
-      "date": "2026-12-16"
+      "date": "2026-12-17"
     },
     {
       "category": "新产品",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "title_cn": "Meta 在迫使 Instinct 退出 WhatsApp 后将 Muse 带入印度市场",
-      "summary": "Muse app will be available only on iOS in India at launch",
-      "summary_cn": "Muse应用程序在印度上线时仅适用于iOS系统",
-      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "title_cn": "Meta的Muse现在可以制作图像和视频，所以请做好准备迎接假期AI垃圾",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "summary_cn": "Meta的Muse智能体用户现在可以生成图像和视频，并在社交媒体巨头的各种应用程序中分享。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "source": "TechCrunch",
-      "date": "2026-12-16"
-    },
-    {
-      "category": "新产品",
-      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-      "title_cn": "三名前红杉资本投资者筹集3.35亿美元，对印度创业者进行20笔投资",
-      "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
-      "summary_cn": "该风险投资公司旨在为印度创业者提供500万美元至3000万美元不等的首轮投资。",
-      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
-      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-      "source": "TechCrunch",
-      "date": "2026-12-16"
+      "date": "2026-12-17"
     },
     {
       "category": "行业热点",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "title_cn": "在“停止培训放射科医生”10年后，人工智能在81%-93%的完整CT报告中表现不佳",
-      "summary": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "summary_cn": "在“停止培训放射科医生”10年后，人工智能在81%-93%的完整CT报告中表现不佳",
-      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "title_cn": "谴责Alpöge和Anthropic的反科学行为",
+      "summary": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "summary_cn": "谴责 Alpöge 和 Anthropic 的反科学行为",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
       "source": "Hacker News",
-      "date": "2026-12-16"
+      "date": "2026-12-17"
     },
     {
       "category": "行业热点",
-      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "title_cn": "全新DeepSeek Flash在Artificial Analysis编码代理指数中得分提高了12分",
-      "summary": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "summary_cn": "全新DeepSeek Flash在Artificial Analysis编码代理指数中得分提高了12分",
-      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "title_cn": "Show HN：我80岁了，用人工智能打造了一个智慧游乐场",
+      "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite,",
+      "summary_cn": "嗨，HN。我80岁了。在我漫长的人生中，我曾是一名裁缝，与人共同创立了田纳西州的The Farm社区和The Book Publishing Company，并花了六十年的时间在铃木俊隆禅师的传承下修习禅宗。我不是程序员。我花了几个月的时间在iPad上打造了这个应用，期间与Claude进行了多次沟通。这个想法很简单：提出一个真正的问题，从79个声音中最多选择10个（佛陀、耶稣、马可·奥勒留、汉娜·阿伦特、弗洛伊德、玛丽·奥利弗、临终关怀护士、您的祖母……），或者添加您自己最喜欢的声音，",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "https://wisdomtable.ai/",
       "source": "Hacker News",
       "date": "2026-12-16"
     }
