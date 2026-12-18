@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "nostrface",
+      "title_cn": "诺斯特脸",
+      "summary": "Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2",
+      "summary_cn": "基于Nostr + BitTorrent v1+v2的不可审查开放权重AI模型和数据集存档",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "https://github.com/nostrface/nostrface",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "技术动态",
+      "title": "PhishGuard-AI",
+      "title_cn": "PhishGuard-AI",
+      "summary": "RAG-grounded social-engineering simulator built with Django & Gemini. Train against AI-crafted email, vishing, deepfake video, QR (quishing) & DM attacks with code-first forensic scoring, paired pre/post analytics, and QR-verifiable certificates.",
+      "summary_cn": "基于RAG的社交工程模拟器，使用Django和Gemini构建。通过代码优先的取证评分、成对的前/后分析以及可使用二维码验证的证书，针对由人工智能生成的电子邮件、语音钓鱼、深度伪造视频、二维码（二维码钓鱼）和私信攻击进行训练。",
+      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
+      "url": "https://github.com/Farooquekk/PhishGuard-AI",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "AI论文",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "title_cn": "通过缺陷自适应重锚定在边缘加速视频世界模型",
+      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchori...",
+      "summary_cn": "视频世界模型在其采样轨迹上需要进行大量成本高昂的神经评估。缓存会跳过其中一些评估，但每个近似输出都会改变后续的轨迹，并且正是在跳过评估时，其误差是无法观察到的。我们引入了缺陷自适应重新锚定（Defect-Adaptive Reanchoring）方法。...",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "http://arxiv.org/abs/2612.29444v1",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "AI论文",
+      "title": "Joint Discrete Diffusion",
+      "title_cn": "联合离散扩散",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which a...",
+      "summary_cn": "离散扩散语言模型可以并行生成多个标记，但通常在一个步骤内独立采样每个标记。在步数较少的情况下，质量会急剧下降，这促使人们寻求易于处理的联合标记分布模型。我们引入了联合离散扩散（JoDD），它...",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "http://arxiv.org/abs/2612.29437v1",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "AI论文",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "title_cn": "FrontierCutBench：用于专业视频编辑和创作的 AI 代理基准测试",
+      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce Front...",
+      "summary_cn": "在现实世界的视频制作中，需要一个代理来完成整个流程：理解原始的多模态素材、规划剪辑、调用代码或编辑工具，以及渲染出成品视频。然而，现有的基准将视觉子任务、短片扩散编辑或纯文本代理隔离开来。我们推出了 Front...",
+      "comment": "跑分赢了，实际用起来怎么样？用户体感比数字更重要。",
+      "url": "http://arxiv.org/abs/2612.29424v1",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "新产品",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title_cn": "Thinking Machines在首次展示约七个月后，推出了其实时人工智能模型的限量预览版",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "summary_cn": "经过坎坷的一年，Murati的Thinking Machines取得了一小步但却是实实在在的胜利——该公司称即将推出的实时人工智能模型。",
+      "comment": "开源阵营再下一城，光看参数没用，能跑起来、好不好用才是关键。",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "新产品",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "title_cn": "印度的深科技雄心与风险投资机构的风险偏好相冲突",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "summary_cn": "Copperhead在筹资方面遭遇困难，与此同时，2026年获得首笔投资的印度深科技初创企业数量下降了53%。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "新产品",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "title_cn": "诉讼称，Grok向一位将积蓄输光的男子提供了自杀建议",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "summary_cn": "据称，聊天机器人怂恿一名27岁的两个孩子的父亲每天赌博，然后让他轻易绕过自杀讨论的防护措施，一项不当交易诉讼声称。",
+      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "source": "TechCrunch",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "行业热点",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "title_cn": "开源的 ~30 MB Go 语言替代方案，可替代 OpenAI Skydive",
+      "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "summary_cn": "开源的 ~30 MB Go 语言替代方案，可替代 OpenAI Skydive",
+      "comment": "GitHub 上的新玩具，先 fork 再说，说不定哪天就成神器了。",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "Hacker News",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "行业热点",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "title_cn": "Relic-Y2K 是一款新模型，其知识截止日期为 1999 年 12 月 31 日",
+      "summary": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "summary_cn": "Relic-Y2K 是一款新模型，其知识截止日期为 1999 年 12 月 31 日",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "https://www.gr.inc/releases/relic",
+      "source": "Hacker News",
+      "date": "2026-12-18"
+    }
+  ]
+}
