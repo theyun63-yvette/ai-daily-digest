@@ -1,54 +1,76 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "items": [
     {
       "category": "技术动态",
-      "title": "vkllm",
-      "title_cn": "维克勒姆",
-      "summary": "Zero-dependency C11 Vulkan LLM inference engine",
-      "summary_cn": "零依赖 C11 Vulkan LLM 推理引擎",
+      "title": "beacon-station-144",
+      "title_cn": "信标站-144",
+      "summary": "Alan Vo | Work in progress: beacon-station-144",
+      "summary_cn": "Alan Vo | 进行中：灯塔站-144",
       "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "https://github.com/Topurrra/vkllm",
-      "date": "2026-12-19"
+      "url": "https://github.com/ALANDVO/beacon-station-144",
+      "date": "2026-12-20"
     },
     {
       "category": "技术动态",
-      "title": "PhishGuard-AI",
-      "title_cn": "PhishGuard-AI",
-      "summary": "RAG-grounded social-engineering simulator built with Django & Gemini. Train against AI-crafted email, vishing, deepfake video, QR (quishing) & DM attacks with code-first forensic scoring, paired pre/post analytics, and QR-verifiable certificates.",
-      "summary_cn": "基于RAG的社交工程模拟器，使用Django和Gemini构建。通过代码优先的取证评分、成对的前/后分析以及可使用二维码验证的证书，针对由人工智能生成的电子邮件、语音钓鱼、深度伪造视频、二维码（二维码钓鱼）和私信攻击进行训练。",
-      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
-      "url": "https://github.com/Farooquekk/PhishGuard-AI",
-      "date": "2026-12-19"
+      "title": "lumen-engine-144",
+      "title_cn": "流明引擎144",
+      "summary": "Alan Vo | Work in progress: lumen-engine-144",
+      "summary_cn": "Alan Vo | 进行中：lumen-engine-144",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://github.com/ALANDVO/lumen-engine-144",
+      "date": "2026-12-20"
     },
     {
       "category": "AI论文",
       "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-      "title_cn": "通过缺陷自适应重锚在边缘加速视频世界模型",
+      "title_cn": "通过缺陷自适应重锚定在边缘加速视频世界模型",
       "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchori...",
       "summary_cn": "视频世界模型在其采样轨迹上需要进行许多成本高昂的神经评估。缓存会跳过其中一些评估，但每个近似输出都会改变后续的轨迹，并且正是在跳过评估时，其误差是无法观察到的。我们引入了缺陷自适应重新锚定（Defect-Adaptive Reanchoring）方法。...",
       "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
       "url": "http://arxiv.org/abs/2612.29444v1",
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     },
     {
       "category": "AI论文",
       "title": "Joint Discrete Diffusion",
       "title_cn": "联合离散扩散",
       "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which a...",
-      "summary_cn": "离散扩散语言模型可以并行生成多个token，但通常在一个步骤内独立采样每个token。在步数较少的情况下，质量会急剧下降，因此需要使用易于处理的联合标记分布模型。我们引入了联合离散扩散（JoDD），它...",
-      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "summary_cn": "离散扩散语言模型可以并行生成多个token，但通常在一个步骤内独立采样每个token。在步数较少的情况下，质量会急剧下降，这促使人们寻求易于处理的联合标记分布模型。我们引入了联合离散扩散（JoDD），它...",
+      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
       "url": "http://arxiv.org/abs/2612.29437v1",
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     },
     {
       "category": "AI论文",
       "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-      "title_cn": "FrontierCutBench：用于专业视频编辑和创作的 AI 代理基准测试",
+      "title_cn": "FrontierCutBench：对用于专业视频编辑和创作的 AI 代理进行基准测试",
       "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce Front...",
       "summary_cn": "在现实世界的视频制作中，需要一个代理来完成整个流程：理解原始的多模态素材、规划剪辑、调用代码或编辑工具，以及渲染出成品视频。然而，现有的基准将视觉子任务、短片扩散编辑或纯文本代理隔离开来。我们推出了 Front...",
-      "comment": "基准测试成绩亮眼，但测试集和实际场景是两码事，别被数字忽悠。",
+      "comment": "跑分赢了，实际用起来怎么样？用户体感比数字更重要。",
       "url": "http://arxiv.org/abs/2612.29424v1",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "新产品",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "title_cn": "美国联邦航空管理局（FAA）的举报人称，人工智能的推广让空中交通管制员感到“困惑和沮丧”",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "summary_cn": "美国联邦航空管理局的一名空中交通管制员表示，名为SMART系统的AI工具的“仓促整合”让他的同事们“感到困惑和沮丧”。",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "新产品",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "title_cn": "Anthropic 是为了安全而限制人工智能研究，还是为了“削弱”竞争对手？",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "summary_cn": "Anthropic表示：“我们预计这种做法不会受欢迎。”",
+      "comment": "学术研究值不值，看实验设计和数据集，光看摘要都是纸上谈兵。",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
       "date": "2026-12-19"
     },
     {
@@ -56,55 +78,33 @@
       "title": "Cybersecurity leaders are not alright",
       "title_cn": "网络安全领导者并不乐观",
       "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-      "summary_cn": "人工智能驱动的网络攻击大幅增加，让首席信息安全官（CISO）感到警觉、担忧，并对他们抵御网络犯罪分子和政府攻击者的能力感到恐慌。有人认为最坏的情况尚未到来。",
-      "comment": "监管落地对行业是双刃剑，合规成本飙升，小玩家可能被挤出市场。",
+      "summary_cn": "人工智能驱动的网络攻击大幅增加，让首席信息安全官（CISO）感到警惕、担忧和恐慌，担心自己是否有能力抵御网络犯罪分子和政府攻击者。有人认为最坏的情况尚未到来。",
+      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
       "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
       "source": "TechCrunch",
       "date": "2026-12-19"
     },
     {
-      "category": "新产品",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "title_cn": "a16z明星人物Martin Casado谈论我们为什么不应该害怕人工智能安全末日",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "summary_cn": "Andreessen Horowitz的明星人工智能投资者Martin Casado表示，在所有让他对人工智能感到担忧的事情中（他有一份清单），网络安全并不让他感到害怕。",
-      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch",
-      "date": "2026-12-18"
-    },
-    {
-      "category": "新产品",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "title_cn": "EFF呼吁谷歌允许所有人关闭搜索中的人工智能功能，并推出了一个移除人工智能的扩展程序",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "summary_cn": "该数字权利组织还推出了一款免费的浏览器扩展程序，用于删除Google和Bing上由人工智能生成的摘要。",
-      "comment": "社区狂欢，实际部署成本你考虑过吗？",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch",
-      "date": "2026-12-18"
+      "category": "行业热点",
+      "title": "AI Regulation Updates - EU AI Act Implementation",
+      "title_cn": "人工智能监管最新动态 - 《欧盟人工智能法案》实施",
+      "summary": "European Union implements AI Act, setting global standard for AI regulation.",
+      "summary_cn": "欧盟实施《人工智能法案》，为人工智能监管设定全球标准。",
+      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "source": "template",
+      "date": "2026-12-20"
     },
     {
       "category": "行业热点",
-      "title": "Ask HN: How can one help improve open models?",
-      "title_cn": "问HN：如何帮助改进开源模型？",
-      "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?",
-      "summary_cn": "在 Anthropic 对预训练研究施加限制之后，我很好奇，人们如何才能帮助改进开放模型？",
-      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "source": "Hacker News",
-      "date": "2026-12-19"
-    },
-    {
-      "category": "行业热点",
-      "title": "Expanding our safeguards on AI research",
-      "title_cn": "加强我们对人工智能研究的保障措施",
-      "summary": "Expanding our safeguards on AI research",
-      "summary_cn": "加强我们对人工智能研究的保障措施",
-      "comment": "新论文发布，先别急着引用，等社区复现和讨论再说。",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "Hacker News",
-      "date": "2026-12-19"
+      "title": "AI Chip Market Competition Intensifies",
+      "title_cn": "人工智能芯片市场竞争加剧",
+      "summary": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
+      "summary_cn": "英伟达、AMD和英特尔通过推出新产品，在人工智能芯片市场展开激烈竞争。",
+      "comment": "商业模型再升级，功能看着牛，钱包要捂紧。",
+      "url": "https://www.reuters.com/technology/artificial-intelligence/",
+      "source": "template",
+      "date": "2026-12-20"
     }
   ]
 }
