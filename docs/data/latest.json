@@ -1,110 +1,110 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
     {
       "category": "技术动态",
-      "title": "beacon-station-144",
-      "title_cn": "信标站-144",
-      "summary": "Alan Vo | Work in progress: beacon-station-144",
-      "summary_cn": "Alan Vo | 进行中：灯塔站-144",
-      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "https://github.com/ALANDVO/beacon-station-144",
-      "date": "2026-12-20"
+      "title": "atlas-station-145",
+      "title_cn": "atlas-站点-145",
+      "summary": "Alan Vo | Work in progress: atlas-station-145",
+      "summary_cn": "Alan Vo | 进行中：atlas-station-145",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://github.com/ALANDVO/atlas-station-145",
+      "date": "2026-12-21"
     },
     {
       "category": "技术动态",
-      "title": "lumen-engine-144",
-      "title_cn": "流明引擎144",
-      "summary": "Alan Vo | Work in progress: lumen-engine-144",
-      "summary_cn": "Alan Vo | 进行中：lumen-engine-144",
-      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
-      "url": "https://github.com/ALANDVO/lumen-engine-144",
-      "date": "2026-12-20"
+      "title": "signal-hub-145",
+      "title_cn": "信号集线器-145",
+      "summary": "Ryan Vo | Work in progress: signal-hub-145",
+      "summary_cn": "Ryan Vo | 进行中：signal-hub-145",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://github.com/A220man/signal-hub-145",
+      "date": "2026-12-21"
     },
     {
       "category": "AI论文",
-      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-      "title_cn": "通过缺陷自适应重锚定在边缘加速视频世界模型",
-      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchori...",
-      "summary_cn": "视频世界模型在其采样轨迹上需要进行许多成本高昂的神经评估。缓存会跳过其中一些评估，但每个近似输出都会改变后续的轨迹，并且正是在跳过评估时，其误差是无法观察到的。我们引入了缺陷自适应重新锚定（Defect-Adaptive Reanchoring）方法。...",
-      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
-      "url": "http://arxiv.org/abs/2612.29444v1",
-      "date": "2026-12-20"
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "title_cn": "AuroRUA：通过反思性微调将VLM训练成开源机器人使用代理",
+      "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effect...",
+      "summary_cn": "虽然专有视觉-语言模型（VLM）在机器人操作方面表现出色，但如何训练相应的开源机器人使用代理仍然是一个悬而未决的问题。为此，我们推出了 AuroRUA，这是一个通过适当的工具和效果进行训练的机器人使用代理。...",
+      "comment": "开源阵营再下一城，光看参数没用，能跑起来、好不好用才是关键。",
+      "url": "http://arxiv.org/abs/2612.31345v1",
+      "date": "2026-12-21"
     },
     {
       "category": "AI论文",
-      "title": "Joint Discrete Diffusion",
-      "title_cn": "联合离散扩散",
-      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which a...",
-      "summary_cn": "离散扩散语言模型可以并行生成多个token，但通常在一个步骤内独立采样每个token。在步数较少的情况下，质量会急剧下降，这促使人们寻求易于处理的联合标记分布模型。我们引入了联合离散扩散（JoDD），它...",
-      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
-      "url": "http://arxiv.org/abs/2612.29437v1",
-      "date": "2026-12-20"
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "title_cn": "SOLO：来自离线智能体交互的自监督策略内强化学习",
+      "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline traject...",
+      "summary_cn": "在线强化学习（RL）推动了大语言模型（LLM）智能体的进步，但构建和运行能够忠实模拟现实世界工作流程的RL环境已成为一个瓶颈。我们提出了 SOLO，这是一个基于记录的交互（即离线轨迹）进行策略内强化学习的框架。...",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://arxiv.org/abs/2612.31328v1",
+      "date": "2026-12-21"
     },
     {
       "category": "AI论文",
-      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-      "title_cn": "FrontierCutBench：对用于专业视频编辑和创作的 AI 代理进行基准测试",
-      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce Front...",
-      "summary_cn": "在现实世界的视频制作中，需要一个代理来完成整个流程：理解原始的多模态素材、规划剪辑、调用代码或编辑工具，以及渲染出成品视频。然而，现有的基准将视觉子任务、短片扩散编辑或纯文本代理隔离开来。我们推出了 Front...",
-      "comment": "跑分赢了，实际用起来怎么样？用户体感比数字更重要。",
-      "url": "http://arxiv.org/abs/2612.29424v1",
-      "date": "2026-12-20"
-    },
-    {
-      "category": "新产品",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "title_cn": "美国联邦航空管理局（FAA）的举报人称，人工智能的推广让空中交通管制员感到“困惑和沮丧”",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "summary_cn": "美国联邦航空管理局的一名空中交通管制员表示，名为SMART系统的AI工具的“仓促整合”让他的同事们“感到困惑和沮丧”。",
-      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch",
-      "date": "2026-12-19"
-    },
-    {
-      "category": "新产品",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "title_cn": "Anthropic 是为了安全而限制人工智能研究，还是为了“削弱”竞争对手？",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "summary_cn": "Anthropic表示：“我们预计这种做法不会受欢迎。”",
-      "comment": "学术研究值不值，看实验设计和数据集，光看摘要都是纸上谈兵。",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch",
-      "date": "2026-12-19"
-    },
-    {
-      "category": "新产品",
-      "title": "Cybersecurity leaders are not alright",
-      "title_cn": "网络安全领导者并不乐观",
-      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-      "summary_cn": "人工智能驱动的网络攻击大幅增加，让首席信息安全官（CISO）感到警惕、担忧和恐慌，担心自己是否有能力抵御网络犯罪分子和政府攻击者。有人认为最坏的情况尚未到来。",
-      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-      "source": "TechCrunch",
-      "date": "2026-12-19"
-    },
-    {
-      "category": "行业热点",
-      "title": "AI Regulation Updates - EU AI Act Implementation",
-      "title_cn": "人工智能监管最新动态 - 《欧盟人工智能法案》实施",
-      "summary": "European Union implements AI Act, setting global standard for AI regulation.",
-      "summary_cn": "欧盟实施《人工智能法案》，为人工智能监管设定全球标准。",
+      "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+      "title_cn": "DispatchEvolve：针对具有多目标约束的工业网约车调度引擎的自主策略演进",
+      "summary": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, and locally promising ...",
+      "summary_cn": "网约车调度引擎必须不断适应不断变化的需求、供应和司机行为，同时兼顾多个相互关联的业务目标。剩余的收益集中在特定的运营场景中，但尚不清楚应修改哪些场景和政策，而且在局部地区具有潜力。...",
       "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "source": "template",
+      "url": "http://arxiv.org/abs/2612.31313v1",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "新产品",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "title_cn": "在印度，得益于人工智能的推动，占星应用的使用量已超过约会应用。",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "summary_cn": "1 月至 11 月期间，印度占星术应用的下载量同比增长超过 100%，而约会应用的下载量则下降了 15%。",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "新产品",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "title_cn": "《沙丘》导演表示“电影中没有人工智能”",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "summary_cn": "“如果它取代了人类的创造力，那就有问题了。”",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "新产品",
+      "title": "US Senate passes new chip export controls",
+      "title_cn": "美国参议院通过新的芯片出口管制法案",
+      "summary": "The House could take up the bill on Monday.",
+      "summary_cn": "众议院可能在周一审议该法案。",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
       "date": "2026-12-20"
     },
     {
       "category": "行业热点",
-      "title": "AI Chip Market Competition Intensifies",
-      "title_cn": "人工智能芯片市场竞争加剧",
-      "summary": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
-      "summary_cn": "英伟达、AMD和英特尔通过推出新产品，在人工智能芯片市场展开激烈竞争。",
-      "comment": "商业模型再升级，功能看着牛，钱包要捂紧。",
-      "url": "https://www.reuters.com/technology/artificial-intelligence/",
-      "source": "template",
-      "date": "2026-12-20"
+      "title": "Napster – Visible AI Agents with Voice, Video and Memory",
+      "title_cn": "Napster – 具备语音、视频和记忆功能的可见式AI代理",
+      "summary": "Napster – Visible AI Agents with Voice, Video and Memory",
+      "summary_cn": "Napster – 具备语音、视频和记忆功能的可见式AI代理",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://www.napster.com",
+      "source": "Hacker News",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "行业热点",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "title_cn": "Anthropic 设计的 Rattle 用于防止机器学习研究",
+      "summary": "Anthropic designed Rattle to prevent ML research",
+      "summary_cn": "Anthropic 设计的 Rattle 用于防止机器学习研究",
+      "comment": "论文看着高大上，代码开源了吗？复现了吗？别光说不练。",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "source": "Hacker News",
+      "date": "2026-12-21"
     }
   ]
 }
