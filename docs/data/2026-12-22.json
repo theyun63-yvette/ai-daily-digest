@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "MIT-No-Proprietary-AI",
+      "title_cn": "麻省理工学院-非专有-AI",
+      "summary": "MIT + NO PROPRIETARY AI License (MIT-NPAI-1.0). MIT-style terms that exclude Claude and the development of other closed-weight AI models. An independent adaptation of The Shop’s MITNC-1.0.",
+      "summary_cn": "麻省理工学院 + 无专有人工智能许可证 (MIT-NPAI-1.0)。麻省理工学院风格的术语，排除了克劳德和其他封闭权重人工智能模型的开发。 The Shop 的 MITNC-1.0 的独立改编版。",
+      "comment": "社区狂欢，实际部署成本你考虑过吗？",
+      "url": "https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI",
+      "date": "2026-12-22"
+    },
+    {
+      "category": "技术动态",
+      "title": "qore-dlkit",
+      "title_cn": "qore-dlkit",
+      "summary": "One-command installer for the NVIDIA driver, CUDA, PyTorch, TensorFlow and JAX on Ubuntu 22.04, 24.04 and 26.04. Free alternative to Lambda Stack.",
+      "summary_cn": "适用于 Ubuntu 22.04、24.04 和 26.04 上的 NVIDIA 驱动程序、CUDA、PyTorch、TensorFlow 和 JAX 的一命令安装程序。 Lambda Stack 的免费替代品。",
+      "comment": "开源项目值得支持，文档和社区活跃度比 star 数更重要。",
+      "url": "https://github.com/SeLyOx/qore-dlkit",
+      "date": "2026-12-22"
+    },
+    {
+      "category": "AI论文",
+      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+      "title_cn": "VS-Code Bench：评估编码代理作为通用视觉问题解决者的能力",
+      "summary": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isola...",
+      "summary_cn": "基于扩散或流匹配的视觉生成模型通过将提示与学习的潜在空间中的视觉内容对齐来生成高保真图像和视频。这些空间是不透明的：当生成或编辑失败时，错误很难直接追溯到其来源或在 isola 中纠正...",
+      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
+      "url": "http://arxiv.org/abs/2612.34255v1",
+      "date": "2026-12-22"
+    },
+    {
+      "category": "AI论文",
+      "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+      "title_cn": "RepeatMem：长视野代理内存中范围完整查询的范围感知检索",
+      "summary": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing approaches face a coverage--cost trade-off: full-scan retrieval avoids candidate omission but must ...",
+      "summary_cn": "长期 LLM 代理越来越依赖外部记忆，但范围完整的查询仍然具有挑战性，因为在查询定义的范围内省略证据可能会改变有效答案。现有方法面临覆盖率-成本权衡：全扫描检索可以避免候选遗漏，但必须...",
+      "comment": "商业化产品发布，先看定价策略，再决定要不要入坑。",
+      "url": "http://arxiv.org/abs/2612.34253v1",
+      "date": "2026-12-22"
+    },
+    {
+      "category": "AI论文",
+      "title": "Where Does Capability Go? Decomposing the Cost of Compressing LLMs into Recurrent-Depth Students",
+      "title_cn": "能力去哪儿了？分解将法学硕士压缩为深度复读学生的成本",
+      "summary": "Compressing a large language model into a smaller student trades away capability, but it is rarely clear which capability is lost or why. We study this with Progressive Fold Compression~(\\pfc): we distill Qwen3-4B into recurrent-depth students that share and iterate a block of middle layers, storing...",
+      "summary_cn": "将大型语言模型压缩为较小的学生会牺牲能力，但很少清楚失去了哪种能力或原因。我们用渐进式折叠压缩来研究这个~(\\pfc)：我们将 Qwen3-4B 提炼成循环深度学生，共享和迭代中间层块，存储...",
+      "comment": "新模型发布，效果先观望，按 token 计费的玩法，用得起吗？",
+      "url": "http://arxiv.org/abs/2612.34239v1",
+      "date": "2026-12-22"
+    },
+    {
+      "category": "新产品",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "title_cn": "微软首席执行官抨击人工智能实验室制造网络安全危机，然后从中获利",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "summary_cn": "萨蒂亚·纳德拉 (Satya Nadella) 周日在其个人博客上发表了一篇文章，警告人工智能实验室不仅制造了这种情况，而且还利用自己制造的危机获利。",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "新产品",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "title_cn": "OpenAI 正在放宽对其网络安全专业人员模型的限制",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "summary_cn": "面对企业投诉，OpenAI 发布了一种新的网络安全模型，旨在帮助防御者更快地修补系统。",
+      "comment": "新模型发布，效果先观望，按 token 计费的玩法，用得起吗？",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "新产品",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "title_cn": "Slate Auto 开始生产低成本模拟电动皮卡车",
+      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+      "summary_cn": "Slate Auto正在走许多汽车制造商的弯路，推出了一款简单的、未上漆的灰色电动卡车，缺乏现代汽车中常见的技术附加功能。",
+      "comment": "商业化产品发布，先看定价策略，再决定要不要入坑。",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "source": "TechCrunch",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "行业热点",
+      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+      "title_cn": "如果没有“防御访问”，Claude 不会在我自己的网站上完成 XSS 审核",
+      "summary": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+      "summary_cn": "如果没有“防御访问”，Claude 不会在我自己的网站上完成 XSS 审核",
+      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "Hacker News",
+      "date": "2026-12-22"
+    },
+    {
+      "category": "行业热点",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "title_cn": "显示 HN：Pi、Claude Code 和 OpenCode 插件，当您拒绝时会切换",
+      "summary": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "summary_cn": "显示 HN：Pi、Claude Code 和 OpenCode 插件，当您拒绝时会切换",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "source": "Hacker News",
+      "date": "2026-12-22"
+    }
+  ]
+}
