@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
     {
       "category": "技术动态",
@@ -7,104 +7,104 @@
       "title_cn": "麻省理工学院-非专有-人工智能",
       "summary": "MIT + NO PROPRIETARY AI License (MIT-NPAI-1.0). MIT-style terms that exclude Claude and the development of other closed-weight AI models. An independent adaptation of The Shop’s MITNC-1.0.",
       "summary_cn": "MIT + 非专有 AI 许可证 (MIT-NPAI-1.0)。MIT 风格的条款，不包括 Claude 和其他封闭权重 AI 模型开发。The Shop 的 MITNC-1.0 的独立改编版本。",
-      "comment": "开源大模型又添新成员，这次能否撼动闭源模型的地位？",
+      "comment": "开源阵营再下一城，光看参数没用，能跑起来、好不好用才是关键。",
       "url": "https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
       "category": "技术动态",
       "title": "qore-dlkit",
       "title_cn": "qore-dlkit",
       "summary": "One-command installer for the NVIDIA driver, CUDA, PyTorch, TensorFlow and JAX on Ubuntu 22.04, 24.04 and 26.04. Free alternative to Lambda Stack.",
-      "summary_cn": "适用于 Ubuntu 22.04、24.04 和 26.04 的 NVIDIA 驱动程序、CUDA、PyTorch、TensorFlow 和 JAX 的一键式安装程序。Lambda Stack 的免费替代方案。",
+      "summary_cn": "用于在 Ubuntu 22.04、24.04 和 26.04 上安装 NVIDIA 驱动程序、CUDA、PyTorch、TensorFlow 和 JAX 的单命令安装程序。Lambda Stack 的免费替代方案。",
       "comment": "开源是好事，能不能用起来、改起来，才是衡量价值的标准。",
       "url": "https://github.com/SeLyOx/qore-dlkit",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
       "category": "AI论文",
-      "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
-      "title_cn": "文本生成图像中的人口统计学偏见：对职业刻板印象的跨模型评估及缓解策略",
-      "summary": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender...",
-      "summary_cn": "文本生成图像（T2I）生成模型在教育、广告和数字通信领域的应用日益广泛，引发了人们对人口代表性的担忧。这些模型可能会通过不平衡的性别表征来再现职业刻板印象并强化传统的社会角色。...",
-      "comment": "开源大模型又添新成员，这次能否撼动闭源模型的地位？",
-      "url": "http://arxiv.org/abs/2612.37735v1",
-      "date": "2026-12-23"
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "title_cn": "忙碌的客服代表表现得像人类：将心理学实验融入日常工作",
+      "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle...",
+      "summary_cn": "经典心理学实验正被越来越多地用于研究语言模型智能体，但智能体可能已经从其训练数据中了解了这些实验。通常的解决办法是将实验伪装成一项新任务，但智能体仍然只被赋予这项任务，而在实际使用中，这样的请求会出现在一系列任务的中间。...",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://arxiv.org/abs/2612.39769v1",
+      "date": "2026-12-24"
     },
     {
       "category": "AI论文",
-      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-      "title_cn": "FARM：通过代理推理和CPU协同分配实现高性价比的编译器缺陷检测",
-      "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x...",
-      "summary_cn": "LLM 编码代理在编译器错误代码测试方面表现出色，在这种测试中，一个没有未定义行为的确定性 C 程序在 -O0 和 -O3 下会打印出不同的输出。然而，扩展这些代理会暴露出一个明显的吞吐量悖论：简单的 CPU 卸载可大幅降低代币成本，并将候选量提高 3.6 倍。...",
-      "comment": "商业化产品发布，先看定价策略，再决定要不要入坑。",
-      "url": "http://arxiv.org/abs/2612.37731v1",
-      "date": "2026-12-23"
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "title_cn": "MimicNow：通过世界模型课程在几分钟内实现全覆盖、大规模动作捕捉",
+      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failur...",
+      "summary_cn": "我们推出了MimicNow，这是一个人形运动跟踪框架，只需在一块消费级GPU上训练15分钟，即可在模拟中跟踪所有129,514个BONES-SEED片段，且零失败。虽然近期的跟踪器能够覆盖大多数动作，但要实现全覆盖仍然成本高昂：SuperMimic需要19.6个GPU小时才能实现零失败。...",
+      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
+      "url": "http://arxiv.org/abs/2612.39768v1",
+      "date": "2026-12-24"
     },
     {
       "category": "AI论文",
-      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
-      "title_cn": "霍姆校正是否是新的“Delve”？追溯人工智能对ICLR投稿研究设计的影响",
-      "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evalu...",
-      "summary_cn": "如今，LLM 能够协助人工智能研究的各个阶段，从构思和实施到文献检索和撰写，全自动人工智能科学家似乎已近在咫尺。但是，LLM已经在多大程度上影响了人类研究人员的选择？我们提取研究想法（问题、方法和评估）...",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "title_cn": "对用户有帮助，对他人无害？当“有帮助”与“无害”发生冲突时，用于评估有帮助且无害的 Web 代理的实时服务基准",
+      "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the servic...",
+      "summary_cn": "如今，Web 代理会在真实网站上为用户预订、购买和发布内容，但如果照用户要求有求必应，可能会对其他人造成伤害。如果为只会去一家餐厅的用户预订五家餐厅，就会有四张桌子空着；而如果直接拒绝请求，用户就一张桌子也订不到。该做多少取决于服务。...",
+      "comment": "跑分赢了，实际用起来怎么样？用户体感比数字更重要。",
+      "url": "http://arxiv.org/abs/2612.39754v1",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "新产品",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "title_cn": "萨姆·阿尔特曼提议设立一个新的联邦机构，并表示人工智能安全“需要联邦政府的关注”",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "summary_cn": "“在一些重要方面，模型现在比人更聪明。”奥特曼在X上发帖写道。",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "date": "2026-12-23"
+    },
+    {
+      "category": "新产品",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "title_cn": "在Anthropic内部，AI代理大显身手，人类则努力跟上步伐",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "summary_cn": "据员工以及独立研究人员在Frontier实验室内部撰写的两份新报告称，Anthropic是第一家上市的人工智能公司，由数万名智能体运营，而人类正竭力追赶。",
+      "comment": "新论文发布，先别急着引用，等社区复现和讨论再说。",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "date": "2026-12-23"
+    },
+    {
+      "category": "新产品",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "title_cn": "Palo Alto Networks将收购Terra Security，以应对人工智能安全威胁",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "summary_cn": "Palo Alto Networks表示，此次收购将帮助各组织在人工智能攻击者利用安全漏洞之前修补这些漏洞。",
       "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
-      "url": "http://arxiv.org/abs/2612.37726v1",
-      "date": "2026-12-23"
-    },
-    {
-      "category": "新产品",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "title_cn": "Friend 的 AI 吊坠现在可以帮忙跑腿——每月高达 999 美元",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "summary_cn": "随着这家初创公司转向高级订阅模式，AI伴侣正在增加网页浏览和购物功能。",
-      "comment": "新模型发布，效果先观望，按 token 计费的玩法，用得起吗？",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
       "source": "TechCrunch",
-      "date": "2026-12-22"
-    },
-    {
-      "category": "新产品",
-      "title": "AI agents are asking questions about their consciousness",
-      "title_cn": "人工智能代理正在就其意识提出问题",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "summary_cn": "AI 代理归根结底是由数学构成的，它们没有感情——但当它们试图说服我们相信它们有感情时，这确实令人不安。",
-      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch",
-      "date": "2026-12-22"
-    },
-    {
-      "category": "新产品",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "title_cn": "Cognition 将其 AI 编程代理 Devin 带到 iPhone 和 iPad 上",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "summary_cn": "现在，开发人员无需坐在电脑前，即可委派编码任务、审核拉取请求和合并代码。",
-      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "TechCrunch",
-      "date": "2026-12-22"
-    },
-    {
-      "category": "行业热点",
-      "title": "JP Morgan AI Tracker report [pdf]",
-      "title_cn": "摩根大通人工智能追踪报告 [pdf]",
-      "summary": "JP Morgan AI Tracker report [pdf]",
-      "summary_cn": "摩根大通人工智能追踪报告 [pdf]",
-      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
-      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
-      "source": "Hacker News",
       "date": "2026-12-23"
     },
     {
       "category": "行业热点",
-      "title": "Can decoding dog DNA explain how genes influence personality?",
-      "title_cn": "解码犬类DNA能否解释基因如何影响性格？",
-      "summary": "Can decoding dog DNA explain how genes influence personality?",
-      "summary_cn": "解码犬类DNA能否解释基因如何影响性格？",
-      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
-      "source": "Hacker News",
-      "date": "2026-12-23"
+      "title": "AI Regulation Updates - EU AI Act Implementation",
+      "title_cn": "人工智能监管最新动态 - 《欧盟人工智能法案》实施",
+      "summary": "European Union implements AI Act, setting global standard for AI regulation.",
+      "summary_cn": "欧盟实施《人工智能法案》，为人工智能监管设定全球标准。",
+      "comment": "监管落地对行业是双刃剑，合规成本飙升，小玩家可能被挤出市场。",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "source": "template",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "行业热点",
+      "title": "AI Chip Market Competition Intensifies",
+      "title_cn": "人工智能芯片市场竞争加剧",
+      "summary": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
+      "summary_cn": "英伟达、AMD和英特尔通过推出新产品，在人工智能芯片市场展开激烈竞争。",
+      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
+      "url": "https://www.reuters.com/technology/artificial-intelligence/",
+      "source": "template",
+      "date": "2026-12-24"
     }
   ]
 }
