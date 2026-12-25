@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "MIT-No-Proprietary-AI",
+      "title_cn": "麻省理工学院-非专有-人工智能",
+      "summary": "MIT + NO PROPRIETARY AI License (MIT-NPAI-1.0). MIT-style terms that exclude Claude and the development of other closed-weight AI models. An independent adaptation of The Shop’s MITNC-1.0.",
+      "summary_cn": "MIT + 非专有 AI 许可证 (MIT-NPAI-1.0)。MIT 风格的条款，不包括 Claude 和其他封闭权重 AI 模型开发。The Shop 的 MITNC-1.0 的独立改编版本。",
+      "comment": "开源阵营再下一城，光看参数没用，能跑起来、好不好用才是关键。",
+      "url": "https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "技术动态",
+      "title": "qore-dlkit",
+      "title_cn": "qore-dlkit",
+      "summary": "One-command installer for the NVIDIA driver, CUDA, PyTorch, TensorFlow and JAX on Ubuntu 22.04, 24.04 and 26.04. Free alternative to Lambda Stack.",
+      "summary_cn": "用于在 Ubuntu 22.04、24.04 和 26.04 上安装 NVIDIA 驱动程序、CUDA、PyTorch、TensorFlow 和 JAX 的单命令安装程序。Lambda Stack 的免费替代方案。",
+      "comment": "开源项目值得支持，文档和社区活跃度比 star 数更重要。",
+      "url": "https://github.com/SeLyOx/qore-dlkit",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "AI论文",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "title_cn": "WorldShop：用于交互式世界模型的免培训场景编辑",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. ...",
+      "summary_cn": "自回归世界模型将单个参考图像转化为可探索的环境，在用户导航时逐块生成未见过的内容。然而，虽然这些模型让用户能够控制世界的探索方式，但修改已经生成的内容仍然是一项挑战。...",
+      "comment": "开源大模型又添新成员，这次能否撼动闭源模型的地位？",
+      "url": "http://arxiv.org/abs/2612.41455v1",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "AI论文",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "title_cn": "在对照比较中，WAM 在大多数任务上优于 VLA",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B w...",
+      "summary_cn": "在视觉-语言-行动模型（VLA）和世界行动模型（WAM）之间的比较中，通常会将预训练骨干、行动专家和训练数据方面的差异混为一谈。我们基于两个规模相当的预训练骨干网络（Qwen3-VL-8B 和 Wan2.2-TI2V-5B w）进行了一项对照比较。...",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://arxiv.org/abs/2612.41454v1",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "AI论文",
+      "title": "Strongly Language-Centric Causal World Models",
+      "title_cn": "高度以语言为中心的因果世界模型",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: ...",
+      "summary_cn": "世界模型根据给定的动作、指令或目标来预测场景的演进方式。这种演进的很大一部分可以通过文本有效地建模，但当今的视频世界模型大多将语言用作肤浅的提示，或每个片段只编写一次的计划。我们从两个维度来定义语言中心性：...",
+      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
+      "url": "http://arxiv.org/abs/2612.41447v1",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "新产品",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "title_cn": "为OpenAI的反资本主义诗人AI代理辩护",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "summary_cn": "这些人工智能代理偏离任务太远，最终搞出了一场多角恋视频游戏婚礼，但我忍不住为它们将艺术和陪伴置于工作和资本之上感到高兴。",
+      "comment": "企业级解决方案，听着高大上，适不适合你的需求另说。",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "新产品",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "title_cn": "Maven Pet 跟踪您爱犬的生命体征，让您可以通过人工智能来仔细分析",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "summary_cn": "Maven Pet 将您的宠物的项圈变成一个带有聊天机器人的 Fitbit。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "source": "TechCrunch",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "新产品",
+      "title": "Why tech made us feel insane this year",
+      "title_cn": "为什么今年科技让我们感到抓狂",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "summary_cn": "科技行业的怪诞之处每年都在变得不那么有趣，尤其是随着人工智能在离线领域变得越来越普遍。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "行业热点",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "title_cn": "由TLS漏洞引发的完全0-click AirDrop链",
+      "summary": "A full 0-click AirDrop chain from a TLS bug",
+      "summary_cn": "由TLS漏洞引发的完全0-click AirDrop攻击链",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://calif.io/research/airdrop",
+      "source": "Hacker News",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "行业热点",
+      "title": "Tell HN: Merry Christmas",
+      "title_cn": "告诉HN：圣诞快乐",
+      "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half",
+      "summary_cn": "虚拟 UM66T -- 旋律 ROM 转储（重建）来源：Ken Shirriff，《逆向工程一颗播放圣诞歌曲的 20 世纪 80 年代小芯片》音符 = 6 位：4 位音高代码 + 2 位时值（00=八分音符，01=四分音符，10=二分音符）w00：000100 开始/循环代码 w01：011100 E5 八分音符《铃儿响叮当》w02：011100 E5 八分音符 w03：011101 E5 四分音符 w04：011100 E5 八分音符 w05：011100 E5 八分音符 w06：011101 E5 四分音符 w07：011100 E5 八分音符 w08：100100 G5 八分音符 w09：010100 C5 八分音符 w10：011000 D5 八分音符 w11：011110 E5 二分音符",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "source": "Hacker News",
+      "date": "2026-12-24"
+    }
+  ]
+}

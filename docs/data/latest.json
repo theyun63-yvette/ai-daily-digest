@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
       "category": "技术动态",
@@ -9,7 +9,7 @@
       "summary_cn": "MIT + 非专有 AI 许可证 (MIT-NPAI-1.0)。MIT 风格的条款，不包括 Claude 和其他封闭权重 AI 模型开发。The Shop 的 MITNC-1.0 的独立改编版本。",
       "comment": "开源阵营再下一城，光看参数没用，能跑起来、好不好用才是关键。",
       "url": "https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "category": "技术动态",
@@ -17,93 +17,93 @@
       "title_cn": "qore-dlkit",
       "summary": "One-command installer for the NVIDIA driver, CUDA, PyTorch, TensorFlow and JAX on Ubuntu 22.04, 24.04 and 26.04. Free alternative to Lambda Stack.",
       "summary_cn": "用于在 Ubuntu 22.04、24.04 和 26.04 上安装 NVIDIA 驱动程序、CUDA、PyTorch、TensorFlow 和 JAX 的单命令安装程序。Lambda Stack 的免费替代方案。",
-      "comment": "开源是好事，能不能用起来、改起来，才是衡量价值的标准。",
+      "comment": "开源项目值得支持，文档和社区活跃度比 star 数更重要。",
       "url": "https://github.com/SeLyOx/qore-dlkit",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "category": "AI论文",
-      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-      "title_cn": "忙碌的客服代表表现得像人类：将心理学实验融入日常工作",
-      "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle...",
-      "summary_cn": "经典心理学实验正被越来越多地用于研究语言模型智能体，但智能体可能已经从其训练数据中了解了这些实验。通常的解决办法是将实验伪装成一项新任务，但智能体仍然只被赋予这项任务，而在实际使用中，这样的请求会出现在一系列任务的中间。...",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "title_cn": "WorldShop：用于交互式世界模型的免培训场景编辑",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. ...",
+      "summary_cn": "自回归世界模型将单个参考图像转化为可探索的环境，在用户导航时逐块生成未见过的内容。然而，虽然这些模型让用户能够控制世界的探索方式，但修改已经生成的内容仍然是一项挑战。...",
+      "comment": "开源大模型又添新成员，这次能否撼动闭源模型的地位？",
+      "url": "http://arxiv.org/abs/2612.41455v1",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "AI论文",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "title_cn": "在对照比较中，WAM 在大多数任务上优于 VLA",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B w...",
+      "summary_cn": "在视觉-语言-行动模型（VLA）和世界行动模型（WAM）之间的比较中，通常会将预训练骨干、行动专家和训练数据方面的差异混为一谈。我们基于两个规模相当的预训练骨干网络（Qwen3-VL-8B 和 Wan2.2-TI2V-5B w）进行了一项对照比较。...",
       "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
-      "url": "http://arxiv.org/abs/2612.39769v1",
-      "date": "2026-12-24"
+      "url": "http://arxiv.org/abs/2612.41454v1",
+      "date": "2026-12-25"
     },
     {
       "category": "AI论文",
-      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-      "title_cn": "MimicNow：通过世界模型课程在几分钟内实现全覆盖、大规模动作捕捉",
-      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failur...",
-      "summary_cn": "我们推出了MimicNow，这是一个人形运动跟踪框架，只需在一块消费级GPU上训练15分钟，即可在模拟中跟踪所有129,514个BONES-SEED片段，且零失败。虽然近期的跟踪器能够覆盖大多数动作，但要实现全覆盖仍然成本高昂：SuperMimic需要19.6个GPU小时才能实现零失败。...",
-      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
-      "url": "http://arxiv.org/abs/2612.39768v1",
+      "title": "Strongly Language-Centric Causal World Models",
+      "title_cn": "高度以语言为中心的因果世界模型",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: ...",
+      "summary_cn": "世界模型根据给定的动作、指令或目标来预测场景的演进方式。这种演进的很大一部分可以通过文本有效地建模，但当今的视频世界模型大多将语言用作肤浅的提示，或每个片段只编写一次的计划。我们从两个维度来定义语言中心性：...",
+      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
+      "url": "http://arxiv.org/abs/2612.41447v1",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "新产品",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "title_cn": "为OpenAI的反资本主义诗人AI代理辩护",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "summary_cn": "这些人工智能代理偏离任务太远，最终搞出了一场多角恋视频游戏婚礼，但我忍不住为它们将艺术和陪伴置于工作和资本之上感到高兴。",
+      "comment": "企业级解决方案，听着高大上，适不适合你的需求另说。",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
       "date": "2026-12-24"
     },
     {
-      "category": "AI论文",
-      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-      "title_cn": "对用户有帮助，对他人无害？当“有帮助”与“无害”发生冲突时，用于评估有帮助且无害的 Web 代理的实时服务基准",
-      "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the servic...",
-      "summary_cn": "如今，Web 代理会在真实网站上为用户预订、购买和发布内容，但如果照用户要求有求必应，可能会对其他人造成伤害。如果为只会去一家餐厅的用户预订五家餐厅，就会有四张桌子空着；而如果直接拒绝请求，用户就一张桌子也订不到。该做多少取决于服务。...",
-      "comment": "跑分赢了，实际用起来怎么样？用户体感比数字更重要。",
-      "url": "http://arxiv.org/abs/2612.39754v1",
+      "category": "新产品",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "title_cn": "Maven Pet 跟踪您爱犬的生命体征，让您可以通过人工智能来仔细分析",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "summary_cn": "Maven Pet 将您的宠物的项圈变成一个带有聊天机器人的 Fitbit。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "source": "TechCrunch",
       "date": "2026-12-24"
     },
     {
       "category": "新产品",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "title_cn": "萨姆·阿尔特曼提议设立一个新的联邦机构，并表示人工智能安全“需要联邦政府的关注”",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "summary_cn": "“在一些重要方面，模型现在比人更聪明。”奥特曼在X上发帖写道。",
-      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "title": "Why tech made us feel insane this year",
+      "title_cn": "为什么今年科技让我们感到抓狂",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "summary_cn": "科技行业的怪诞之处每年都在变得不那么有趣，尤其是随着人工智能在离线领域变得越来越普遍。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "source": "TechCrunch",
-      "date": "2026-12-23"
-    },
-    {
-      "category": "新产品",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "title_cn": "在Anthropic内部，AI代理大显身手，人类则努力跟上步伐",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "summary_cn": "据员工以及独立研究人员在Frontier实验室内部撰写的两份新报告称，Anthropic是第一家上市的人工智能公司，由数万名智能体运营，而人类正竭力追赶。",
-      "comment": "新论文发布，先别急着引用，等社区复现和讨论再说。",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch",
-      "date": "2026-12-23"
-    },
-    {
-      "category": "新产品",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "title_cn": "Palo Alto Networks将收购Terra Security，以应对人工智能安全威胁",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "summary_cn": "Palo Alto Networks表示，此次收购将帮助各组织在人工智能攻击者利用安全漏洞之前修补这些漏洞。",
-      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch",
-      "date": "2026-12-23"
-    },
-    {
-      "category": "行业热点",
-      "title": "AI Regulation Updates - EU AI Act Implementation",
-      "title_cn": "人工智能监管最新动态 - 《欧盟人工智能法案》实施",
-      "summary": "European Union implements AI Act, setting global standard for AI regulation.",
-      "summary_cn": "欧盟实施《人工智能法案》，为人工智能监管设定全球标准。",
-      "comment": "监管落地对行业是双刃剑，合规成本飙升，小玩家可能被挤出市场。",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "source": "template",
       "date": "2026-12-24"
     },
     {
       "category": "行业热点",
-      "title": "AI Chip Market Competition Intensifies",
-      "title_cn": "人工智能芯片市场竞争加剧",
-      "summary": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
-      "summary_cn": "英伟达、AMD和英特尔通过推出新产品，在人工智能芯片市场展开激烈竞争。",
-      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
-      "url": "https://www.reuters.com/technology/artificial-intelligence/",
-      "source": "template",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "title_cn": "由TLS漏洞引发的完全0-click AirDrop链",
+      "summary": "A full 0-click AirDrop chain from a TLS bug",
+      "summary_cn": "由TLS漏洞引发的完全0-click AirDrop攻击链",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://calif.io/research/airdrop",
+      "source": "Hacker News",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "行业热点",
+      "title": "Tell HN: Merry Christmas",
+      "title_cn": "告诉HN：圣诞快乐",
+      "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half",
+      "summary_cn": "虚拟 UM66T -- 旋律 ROM 转储（重建）来源：Ken Shirriff，《逆向工程一颗播放圣诞歌曲的 20 世纪 80 年代小芯片》音符 = 6 位：4 位音高代码 + 2 位时值（00=八分音符，01=四分音符，10=二分音符）w00：000100 开始/循环代码 w01：011100 E5 八分音符《铃儿响叮当》w02：011100 E5 八分音符 w03：011101 E5 四分音符 w04：011100 E5 八分音符 w05：011100 E5 八分音符 w06：011101 E5 四分音符 w07：011100 E5 八分音符 w08：100100 G5 八分音符 w09：010100 C5 八分音符 w10：011000 D5 八分音符 w11：011110 E5 二分音符",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "source": "Hacker News",
       "date": "2026-12-24"
     }
   ]
