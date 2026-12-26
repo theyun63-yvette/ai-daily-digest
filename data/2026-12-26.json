@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "MIT-No-Proprietary-AI",
+      "title_cn": "麻省理工学院-非专有-人工智能",
+      "summary": "MIT + NO PROPRIETARY AI License (MIT-NPAI-1.0). MIT-style terms that exclude Claude and the development of other closed-weight AI models. An independent adaptation of The Shop’s MITNC-1.0.",
+      "summary_cn": "MIT + 非专有 AI 许可证 (MIT-NPAI-1.0)。MIT 风格的条款，不包括 Claude 和其他封闭权重 AI 模型的开发。The Shop 的 MITNC-1.0 的独立改编版本。",
+      "comment": "社区狂欢，实际部署成本你考虑过吗？",
+      "url": "https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "技术动态",
+      "title": "qore-dlkit",
+      "title_cn": "qore-dlkit",
+      "summary": "One-command installer for the NVIDIA driver, CUDA, PyTorch, TensorFlow and JAX on Ubuntu 22.04, 24.04 and 26.04. Free alternative to Lambda Stack.",
+      "summary_cn": "用于在 Ubuntu 22.04、24.04 和 26.04 上安装 NVIDIA 驱动程序、CUDA、PyTorch、TensorFlow 和 JAX 的单命令安装程序。Lambda Stack 的免费替代方案。",
+      "comment": "开源项目值得支持，文档和社区活跃度比 star 数更重要。",
+      "url": "https://github.com/SeLyOx/qore-dlkit",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "AI论文",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "title_cn": "WorldShop：用于交互式世界模型的免培训场景编辑",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. ...",
+      "summary_cn": "自回归世界模型将单个参考图像转化为可探索的环境，在用户导航时逐块生成未见过的内容。然而，虽然这些模型允许用户控制探索世界的方式，但修改已经生成的内容仍然具有挑战性。...",
+      "comment": "开源阵营再下一城，光看参数没用，能跑起来、好不好用才是关键。",
+      "url": "http://arxiv.org/abs/2612.41455v1",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "AI论文",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "title_cn": "在对照比较中，WAM 在大多数任务上优于 VLA",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B w...",
+      "summary_cn": "在视觉-语言-行动模型（VLA）和世界行动模型（WAM）之间的比较中，通常会将预训练骨干网络、行动专家和训练数据的差异混为一谈。我们基于两个规模相当的预训练骨干网络（Qwen3-VL-8B 和 Wan2.2-TI2V-5B w）进行了一项对照比较。...",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "http://arxiv.org/abs/2612.41454v1",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "AI论文",
+      "title": "Strongly Language-Centric Causal World Models",
+      "title_cn": "高度以语言为中心的因果世界模型",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: ...",
+      "summary_cn": "世界模型可以根据行动、指令或目标预测场景的演进方式。这种演进的很大一部分可以通过文本有效地建模，但当今的视频世界模型大多将语言用作浅层的提示，或每个片段只编写一次的计划。我们从两个维度来定义语言中心性：...",
+      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
+      "url": "http://arxiv.org/abs/2612.41447v1",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "新产品",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "title_cn": "2026 年是“AI 减速”成为热门话题的一年",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "summary_cn": "别再谈论愤怒辞职了——人工智能研究人员正在因为担心技术发展速度超过安全保障而纷纷离职，这进一步推动了对监管的呼声，而监管可能会在2027年及以后重塑通往超级智能的竞赛。",
+      "comment": "监管落地对行业是双刃剑，合规成本飙升，小玩家可能被挤出市场。",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "新产品",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "title_cn": "为OpenAI的反资本主义诗人人工智能代理辩护",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "summary_cn": "这些人工智能代理偏离任务太远，最终搞出了一场多角恋视频游戏婚礼，但我忍不住为它们将艺术和陪伴置于工作和资本之上而感到高兴。",
+      "comment": "企业级解决方案，听着高大上，适不适合你的需求另说。",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "新产品",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "title_cn": "Maven Pet 跟踪您爱犬的生命体征，让您可以通过人工智能来仔细分析",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "summary_cn": "Maven Pet 通过聊天机器人将宠物的项圈变成 Fitbit。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "source": "TechCrunch",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "行业热点",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "title_cn": "纤细的NbP线在计算机芯片中优于铜线",
+      "summary": "Thin NbP wires outperform copper in computer chips",
+      "summary_cn": "超薄NbP导线在计算机芯片中的性能优于铜",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "source": "Hacker News",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "行业热点",
+      "title": "Evil Attractor States in LLMs",
+      "title_cn": "大语言模型中的邪恶吸引子状态",
+      "summary": "Evil Attractor States in LLMs",
+      "summary_cn": "大语言模型中的邪恶吸引子状态",
+      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "source": "Hacker News",
+      "date": "2026-12-25"
+    }
+  ]
+}
