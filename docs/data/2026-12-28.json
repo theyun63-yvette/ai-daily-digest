@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "konyok",
+      "title_cn": "konyok（一种印尼烈酒）",
+      "summary": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+      "summary_cn": "使用 Rust 编写的本地 LLM 推理引擎，适用于搭载 Apple 芯片的 Mac。在 64 个并行请求下，速度超过 llama.cpp 的 2 倍。OpenAI 兼容服务器、GGUF、连续批处理、MTP。",
+      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
+      "url": "https://github.com/oy-ai/konyok",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "技术动态",
+      "title": "atlas-workbench-145",
+      "title_cn": "atlas-workbench-145",
+      "summary": "Alan Vo | Work in progress: atlas-workbench-145",
+      "summary_cn": "Alan Vo | 进行中：atlas-workbench-145",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://github.com/ALANDVO/atlas-workbench-145",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "AI论文",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "title_cn": "WorldShop：用于交互式世界模型的免培训场景编辑",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. ...",
+      "summary_cn": "自回归世界模型将单个参考图像转化为可探索的环境，在用户导航时逐块生成未见过的内容。然而，虽然这些模型允许用户控制世界的探索方式，但修改已经生成的内容仍然是一项挑战。...",
+      "comment": "开源大模型又添新成员，这次能否撼动闭源模型的地位？",
+      "url": "http://arxiv.org/abs/2612.41455v1",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "AI论文",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "title_cn": "在对照比较中，WAM 在大多数任务上优于 VLA",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B w...",
+      "summary_cn": "在视觉-语言-行动模型（VLA）和世界行动模型（WAM）之间的比较中，通常会将预训练骨干网络、行动专家和训练数据的差异混为一谈。我们基于两个规模相当的预训练骨干网络（Qwen3-VL-8B 和 Wan2.2-TI2V-5B w）进行了一项对照比较。...",
+      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
+      "url": "http://arxiv.org/abs/2612.41454v1",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "AI论文",
+      "title": "Strongly Language-Centric Causal World Models",
+      "title_cn": "高度以语言为中心的因果世界模型",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: ...",
+      "summary_cn": "世界模型会根据给定的动作、指令或目标来预测场景的演进方式。这种演进的很大一部分可以用文本有效地建模，但当今的视频世界模型大多将语言用作肤浅的提示，或每个片段只编写一次的计划。我们从两个维度来定义语言中心性：...",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://arxiv.org/abs/2612.41447v1",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "新产品",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "title_cn": "特朗普警告共和党人，芯片出口法案将使对台湾的攻击“不可避免”",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "summary_cn": "据报道，代表唐纳德·特朗普总统发出的信息警告国会共和党人，新的芯片出口管制“最终可能真的引发第三次世界大战”。",
+      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "新产品",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "title_cn": "谷歌表示，它正在添加防护措施，以防止Gemini削弱加密技术",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "summary_cn": "对于科技公司来说，以安全为名限制人工智能模型的能力可能是一个艰难的决定。",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "新产品",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "title_cn": "亚太地区在高度网络警备中结束2026年",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "summary_cn": "2026年即将结束之际，亚洲处于高度网络警戒状态，疑似人工智能辅助的攻击波及中国支付行业，一系列数据泄露事件使该地区数百万人的个人信息面临风险。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "行业热点",
+      "title": "Time for Anthropic to Build the Tower",
+      "title_cn": "Anthropic 建造大厦的时候到了",
+      "summary": "Time for Anthropic to Build the Tower",
+      "summary_cn": "Anthropic 建造大厦的时候到了",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+      "source": "Hacker News",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "行业热点",
+      "title": "Show HN: Multiplayer ADE for Teams Alignment",
+      "title_cn": "Show HN：用于团队协作的多人ADE",
+      "summary": "I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work. I am done with the MVP which I think I can start piloting to customers. But coming from an engineering background its difficult for me to do sales , marketing , GTM etc. Founders coming from tech background how you handled sales and marketing without getting a co-founder. Or",
+      "summary_cn": "我最近开发了Chord [ https://chord.xerus.ai/ ]，这是一个多人ADE，供团队在构建代理之前先达成一致。我将此作为业余爱好项目来打造，旨在帮助我的团队在代理会话中进行协作并并行开展工作。我已完成了MVP，我认为可以开始向客户进行试点。但我有的是工程背景，因此很难从事销售、营销、GTM 等工作。对于来自技术背景的创始人来说，如何在没有联合创始人的情况下处理销售和营销工作？或者",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://chord.xerus.ai",
+      "source": "Hacker News",
+      "date": "2026-12-28"
+    }
+  ]
+}
