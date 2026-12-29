@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "atlas-workbench-145",
+      "title_cn": "atlas-workbench-145",
+      "summary": "Alan Vo | Work in progress: atlas-workbench-145",
+      "summary_cn": "Alan Vo | 进行中：atlas-workbench-145",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://github.com/ALANDVO/atlas-workbench-145",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "技术动态",
+      "title": "tensor-hub-144",
+      "title_cn": "张量集线器-144",
+      "summary": "Alan Vo | Work in progress: tensor-hub-144",
+      "summary_cn": "Alan Vo | 进行中的工作：tensor-hub-144",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://github.com/ALANDVO/tensor-hub-144",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "AI论文",
+      "title": "The Malice Floor: Robots Do Not Need to Be Cheaper Than You",
+      "title_cn": "恶意底线：机器人不必比你便宜",
+      "summary": "Standard automation models compare machine prices with posted wages, yet certified human output also incurs undetected adversarial losses and ongoing verification overhead. We formalize the Malice Floor ($M_{\\min} > 0$), a strictly positive lower bound on effective human unit cost caused by self-int...",
+      "summary_cn": "标准自动化模型将机器价格与公布的工资进行比较，但经过认证的人工产出也会产生未被察觉的对抗性损失和持续的验证成本。我们对恶意下限（$M_{\\min} > 0$）进行了形式化，这是由自我兴趣引起的有效人工单位成本的严格正下限。...",
+      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
+      "url": "http://arxiv.org/abs/2612.44159v1",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "AI论文",
+      "title": "Unifying seismic measurements reveals computational plasticity in a large language model",
+      "title_cn": "统一地震测量揭示了大型语言模型的计算可塑性",
+      "summary": "A central goal of scientific machine learning is to translate complex observations into quantitative descriptions of the physical world. Here we pursue this goal in seismology with SeisAct, a single model that unifies diverse seismic measurements. SeisAct combines high-resolution waveform features w...",
+      "summary_cn": "科学机器学习的一个核心目标是将复杂的观测结果转化为对物理世界的定量描述。在这里，我们使用SeisAct在地震学领域追求这一目标，SeisAct是一个将各种地震测量统一起来的单一模型。SeisAct将高分辨率波形特征与……相结合...",
+      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
+      "url": "http://arxiv.org/abs/2612.44155v1",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "AI论文",
+      "title": "Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting",
+      "title_cn": "个性化智能体真的能遗忘吗？一种用于选择性遗忘的多场景基准",
+      "summary": "Long-term memory enables personalized language agents to accumulate user knowledge through ongoing interactions. Reliable memory management also requires selective forgetting: suppressing information and its subsequent influence according to user intent, temporal validity, and long-term value, while...",
+      "summary_cn": "长期记忆使个性化语言代理能够通过持续的互动来积累用户知识。可靠的记忆管理还需要有选择地遗忘：根据用户意图、时效性和长期价值来抑制信息及其后续影响，同时...",
+      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
+      "url": "http://arxiv.org/abs/2612.44150v1",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "新产品",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "title_cn": "2027年，人工智能可能为员工带来的“礼物”是更多需要修补的安全漏洞",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "summary_cn": "人工智能尚未带来就业灾难，但它正在挤压初级程序员的生存空间，同时创造了建筑工作岗位，并可能增加对网络威胁防御人才的需求。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "新产品",
+      "title": "Can a word-guessing game keep AI under control?",
+      "title_cn": "猜词游戏能控制人工智能吗？",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "summary_cn": "困惑度提供了一种准确衡量前沿人工智能模型能力的方法，但这并不像听起来那么简单。",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "新产品",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "title_cn": "Megaspeed现面临新加坡的刑事指控",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "summary_cn": "新加坡已对与英伟达丑闻有关的公司Megaspeed提起指控，指控其涉嫌非法转让价值约1.62亿美元的含有英伟达芯片的服务器。该案与美国的出口调查无关，该公司将于2月下旬再次出庭。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "source": "TechCrunch",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "行业热点",
+      "title": "AI Regulation Updates - EU AI Act Implementation",
+      "title_cn": "人工智能监管最新动态 - 《欧盟人工智能法案》实施",
+      "summary": "European Union implements AI Act, setting global standard for AI regulation.",
+      "summary_cn": "欧盟实施《人工智能法案》，为人工智能监管设定全球标准。",
+      "comment": "监管落地对行业是双刃剑，合规成本飙升，小玩家可能被挤出市场。",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "source": "template",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "行业热点",
+      "title": "AI Chip Market Competition Intensifies",
+      "title_cn": "人工智能芯片市场竞争加剧",
+      "summary": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
+      "summary_cn": "英伟达、AMD 和英特尔通过推出新产品，在人工智能芯片市场展开激烈竞争。",
+      "comment": "商业模型再升级，功能看着牛，钱包要捂紧。",
+      "url": "https://www.reuters.com/technology/artificial-intelligence/",
+      "source": "template",
+      "date": "2026-12-29"
+    }
+  ]
+}
