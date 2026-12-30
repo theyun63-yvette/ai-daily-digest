@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "atlas-workbench-145",
+      "title_cn": "atlas-workbench-145",
+      "summary": "Alan Vo | Work in progress: atlas-workbench-145",
+      "summary_cn": "Alan Vo | 进行中：atlas-workbench-145",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://github.com/ALANDVO/atlas-workbench-145",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "技术动态",
+      "title": "nexus-hub-146",
+      "title_cn": "Nexus-Hub-146",
+      "summary": "Ryan Vo | Work in progress: nexus-hub-146",
+      "summary_cn": "Ryan Vo | 进行中：nexus-hub-146",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://github.com/A220man/nexus-hub-146",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "AI论文",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "title_cn": "通过函数对齐来弥合感知与分析动态之间的鸿沟",
+      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations...",
+      "summary_cn": "对复杂过程进行人类建模通常涉及多种表征，这些表征捕捉同一底层现实的不同方面。一种表征中提供的信息可以帮助我们预测另一种表征将如何演变。许多方法通过映射表征来利用这种关系。...",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://arxiv.org/abs/2612.47187v1",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "AI论文",
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "title_cn": "选择遗憾：验证机器人策略的自动评估器",
+      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level aud...",
+      "summary_cn": "自动评估器会选择要部署的机器人策略，但它们的验证方式是通过在三到八种策略中与真实机器人的成功情况进行秩相关性分析。秩相关性并不能说明评估者的首选是否是最佳策略，也不能说明错误选择的代价。我们引入了一种决策层面的审计方法。...",
+      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "url": "http://arxiv.org/abs/2612.47170v1",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "AI论文",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "title_cn": "WoRV-0：通过模拟演示实现具有记忆和推理能力的原生机器人控制",
+      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0,...",
+      "summary_cn": "尖端视觉-语言模型（VLM）可以通过其原生文本界面控制机器人，即使是在需要记忆和推理的任务中也是如此。在 RoboMME 上，GPT-6 Astra 的零样本成功率达到 92.1%，但我们评估的三种开源权重机器人控制 VLM 的成功率仅为 2.6%-18.5%。我们推出了 WoRV-0，...",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://arxiv.org/abs/2612.47164v1",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "新产品",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "title_cn": "Meta一直在宣扬一个关于人工智能的美好故事，但私下里，其首席人工智能官却描绘了一幅截然不同的图景。",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "summary_cn": "如果您还认为有什么东西是私密的，不妨问问亚历山大·王（Alexandr Wang）他今天过得怎么样。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "新产品",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "title_cn": "我们挖掘、我们追问、我们发布：我们最喜爱的2026年独家新闻",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "summary_cn": "以下是我们最喜爱的一些文章，内容涉及网络安全与防御、人工智能、电动汽车和自动驾驶汽车、风险投资以及气候科技。",
+      "comment": "API 上线了，功能强大但按量付费，小团队用前要算好账。",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "新产品",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "title_cn": "SpaceX 为 Future Ventures 的投资者赚了很多钱。现在他们还想赚更多。",
+      "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+      "summary_cn": "Steve Jurvetson和Maryanna Saenko为他们的Future Ventures投资者赚了很多钱，这在很大程度上要归功于SpaceX。尽管现在有更多人想要加入，但两人仍将新基金的规模保持在较小水平，并将其投入到原子级芯片和通用流感疫苗等高风险高回报的项目中。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "source": "TechCrunch",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "行业热点",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "title_cn": "Claude Opus 5.6 基于自身的道德判断悄然破坏了项目",
+      "summary": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "summary_cn": "Claude Opus 5.6 基于自身的道德判断悄然破坏项目",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "Hacker News",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "行业热点",
+      "title": "ChatGPT is not your friend",
+      "title_cn": "ChatGPT 不是您的朋友",
+      "summary": "ChatGPT is not your friend",
+      "summary_cn": "ChatGPT 不是您的朋友",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "source": "Hacker News",
+      "date": "2026-12-30"
+    }
+  ]
+}
