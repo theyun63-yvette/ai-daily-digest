@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "atlas-engine-144",
+      "title_cn": "阿特拉斯引擎144",
+      "summary": "Ryan Vo | Work in progress: atlas-engine-144",
+      "summary_cn": "Ryan Vo | 进行中：atlas-engine-144",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://github.com/A220man/atlas-engine-144",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "技术动态",
+      "title": "axiom-foundry-145",
+      "title_cn": "axiom-foundry-145",
+      "summary": "Alan Vo | Work in progress: axiom-foundry-145",
+      "summary_cn": "Alan Vo | 进行中：axiom-foundry-145",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://github.com/ALANDVO/axiom-foundry-145",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "AI论文",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "title_cn": "AnthroVLA：迈向类人全身智能",
+      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinat...",
+      "summary_cn": "人形行走-操纵系统的任务成功率稳步提高，但在真实机器人上，它们的运动往往仍然不连贯，在动作片段之间有停顿，并且在行走过程中偏离计划的轨迹。相比之下，人类则表现出全身智能（WBI）：在空间上，他们协调...",
+      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
+      "url": "http://arxiv.org/abs/2612.49157v1",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "AI论文",
+      "title": "Threat Protection Configuration for AI-Assisted Programming",
+      "title_cn": "针对 AI 辅助编程的威胁防护配置",
+      "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even...",
+      "summary_cn": "人工智能编码助手可以减少编程工作量，但过度依赖它们可能会绕过程序员在自己编写代码时本应具备的专注力、理解力和判断力。向人工智能发出提示的程序员可能理所当然地希望不费吹灰之力就能完成手头的任务，即使...",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "http://arxiv.org/abs/2612.49152v1",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "AI论文",
+      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "title_cn": "针对基于 3D 高斯溅射的沉浸式场景在 5G/B5G 网络上的流式传输，评估压缩技术",
+      "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dyn...",
+      "summary_cn": "预计通过第五代及更高代（5G/B5G）网络流式传输的沉浸式3D场景将支持扩展现实、全息通信和交互式体可视化等高要求应用。基于高斯的场景表示，包括3D高斯泼洒及其动态...",
+      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
+      "url": "http://arxiv.org/abs/2612.49141v1",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "新产品",
+      "title": "Is Kalshi stacked against the little guy?",
+      "title_cn": "Kalshi是否对小人物不利？",
+      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "summary_cn": "Kalshi表示，每个人都能得到公平对待，但《华尔街日报》的调查表明，一些玩家拥有巨大优势。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "source": "TechCrunch",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "新产品",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "title_cn": "如何让 Google 文档中的 AI 弹出窗口消失",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "summary_cn": "以下是让那些烦人的“使用Gemini撰写”弹出窗口消失的步骤。",
+      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "新产品",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "title_cn": "Meta 一直在讲述一个关于人工智能的美好故事，但私下里，其首席人工智能官却描绘了一幅截然不同的图景。",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "summary_cn": "如果您还认为有什么东西是私密的，不妨问问亚历山大·王（Alexandr Wang）他今天过得怎么样。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "行业热点",
+      "title": "Request Your Claude Data",
+      "title_cn": "申请您的 Claude 数据",
+      "summary": "Request Your Claude Data",
+      "summary_cn": "请求您的 Claude 数据",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "https://declauding.org/",
+      "source": "Hacker News",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "行业热点",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "title_cn": "Anthropic 将间谍软件 Umber Finch 更换为另一种间谍软件：Glistening Summit",
+      "summary": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "summary_cn": "Anthropic 将间谍软件 Umber Finch 替换为另一种间谍软件：Glistening Summit",
+      "comment": "开源是好事，能不能用起来、改起来，才是衡量价值的标准。",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "source": "Hacker News",
+      "date": "2026-12-31"
+    }
+  ]
+}
