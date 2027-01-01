@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
     {
       "category": "技术动态",
@@ -9,7 +9,7 @@
       "summary_cn": "Ryan Vo | 进行中：atlas-engine-144",
       "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
       "url": "https://github.com/A220man/atlas-engine-144",
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "category": "技术动态",
@@ -17,92 +17,92 @@
       "title_cn": "axiom-foundry-145",
       "summary": "Alan Vo | Work in progress: axiom-foundry-145",
       "summary_cn": "Alan Vo | 进行中：axiom-foundry-145",
-      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
       "url": "https://github.com/ALANDVO/axiom-foundry-145",
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "category": "AI论文",
-      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-      "title_cn": "AnthroVLA：迈向类人全身智能",
-      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinat...",
-      "summary_cn": "人形行走-操纵系统的任务成功率稳步提高，但在真实机器人上，它们的运动往往仍然不连贯，在动作片段之间有停顿，并且在行走过程中偏离计划的轨迹。相比之下，人类则表现出全身智能（WBI）：在空间上，他们协调...",
-      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
-      "url": "http://arxiv.org/abs/2612.49157v1",
-      "date": "2026-12-31"
-    },
-    {
-      "category": "AI论文",
-      "title": "Threat Protection Configuration for AI-Assisted Programming",
-      "title_cn": "针对 AI 辅助编程的威胁防护配置",
-      "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even...",
-      "summary_cn": "人工智能编码助手可以减少编程工作量，但过度依赖它们可能会绕过程序员在自己编写代码时本应具备的专注力、理解力和判断力。向人工智能发出提示的程序员可能理所当然地希望不费吹灰之力就能完成手头的任务，即使...",
-      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "http://arxiv.org/abs/2612.49152v1",
-      "date": "2026-12-31"
-    },
-    {
-      "category": "AI论文",
-      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
-      "title_cn": "针对基于 3D 高斯溅射的沉浸式场景在 5G/B5G 网络上的流式传输，评估压缩技术",
-      "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dyn...",
-      "summary_cn": "预计通过第五代及更高代（5G/B5G）网络流式传输的沉浸式3D场景将支持扩展现实、全息通信和交互式体可视化等高要求应用。基于高斯的场景表示，包括3D高斯泼洒及其动态...",
-      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
-      "url": "http://arxiv.org/abs/2612.49141v1",
-      "date": "2026-12-31"
-    },
-    {
-      "category": "新产品",
-      "title": "Is Kalshi stacked against the little guy?",
-      "title_cn": "Kalshi是否对小人物不利？",
-      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
-      "summary_cn": "Kalshi表示，每个人都能得到公平对待，但《华尔街日报》的调查表明，一些玩家拥有巨大优势。",
-      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
-      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
-      "source": "TechCrunch",
-      "date": "2026-12-30"
-    },
-    {
-      "category": "新产品",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "title_cn": "如何让 Google 文档中的 AI 弹出窗口消失",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "summary_cn": "以下是让那些烦人的“使用Gemini撰写”弹出窗口消失的步骤。",
-      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "source": "TechCrunch",
-      "date": "2026-12-30"
-    },
-    {
-      "category": "新产品",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "title_cn": "Meta 一直在讲述一个关于人工智能的美好故事，但私下里，其首席人工智能官却描绘了一幅截然不同的图景。",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "summary_cn": "如果您还认为有什么东西是私密的，不妨问问亚历山大·王（Alexandr Wang）他今天过得怎么样。",
-      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "TechCrunch",
-      "date": "2026-12-30"
-    },
-    {
-      "category": "行业热点",
-      "title": "Request Your Claude Data",
-      "title_cn": "申请您的 Claude 数据",
-      "summary": "Request Your Claude Data",
-      "summary_cn": "请求您的 Claude 数据",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "title_cn": "无声影响：极少的代理间上下文如何塑造大语言模型行为",
+      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation...",
+      "summary_cn": "语言模型正越来越多地被部署为与其它代理进行交互的代理，这增加了先前交互中的信息可能影响后续行为的可能性。我们研究了最少的代理间上下文是否足以产生此类影响。我们使用评估...",
       "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
-      "url": "https://declauding.org/",
-      "source": "Hacker News",
+      "url": "http://arxiv.org/abs/2612.51184v1",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "AI论文",
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "title_cn": "Sapience：一种用于长上下文推理和持续学习的混合架构",
+      "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable tra...",
+      "summary_cn": "前沿模型通过拓宽上下文窗口来处理长输入。互补学习系统理论预测，仅有Transformer是不完整的：就像没有海马体的新皮层一样，一个基板无法同时实现快速的情景记忆和缓慢的泛化。在 Sapience 中，一个可替换的 tra...",
+      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
+      "url": "http://arxiv.org/abs/2612.51130v1",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "AI论文",
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "title_cn": "LaFree 世界模型：用于动作条件化 JEPA 世界模型的无标签预训练",
+      "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two...",
+      "summary_cn": "从图像进行规划的世界模型通常需要为每个片段的每个步骤提供一个动作标签。LaFreeWM 只需要为少数步骤提供标签：它在未标记的视频上端到端地训练一个紧凑的编码器和潜在动态模型，然后在之后学习真实动作。逆模型为两个状态之间的变化命名，...",
+      "comment": "开源大模型又添新成员，这次能否撼动闭源模型的地位？",
+      "url": "http://arxiv.org/abs/2612.51122v1",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "新产品",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "title_cn": "政府在2027年之前再挤进一家初创企业的股份",
+      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "summary_cn": "美国联邦航空管理局（FAA）已经在向这家人工智能初创公司支付费用，以帮助理顺空中交通，现在它也有机会持有该公司多达10%的股份。",
+      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "source": "TechCrunch",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "新产品",
+      "title": "AI is coming up with math that even experts find strange",
+      "title_cn": "人工智能正在提出连专家都觉得奇怪的数学方法",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "summary_cn": "人工智能现在可能正在产生自己的想法，包括一种奇怪的新型数学。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "新产品",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "title_cn": "人工智能的坟场：一个不断更新的失败项目和初创公司名单",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "summary_cn": "从苹果公司一再推迟的Siri人工智能，到OpenAI混乱的“超级应用”发布，本文将盘点那些夭折或未达预期的AIGC项目。",
+      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch",
       "date": "2026-12-31"
     },
     {
       "category": "行业热点",
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "title_cn": "Anthropic 将间谍软件 Umber Finch 更换为另一种间谍软件：Glistening Summit",
-      "summary": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "summary_cn": "Anthropic 将间谍软件 Umber Finch 替换为另一种间谍软件：Glistening Summit",
-      "comment": "开源是好事，能不能用起来、改起来，才是衡量价值的标准。",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "title_cn": "Show HN：PhotoBomb3D – 打印任何图像并将其折叠成3D立方体",
+      "summary": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here: https://henrygetz.github.io/PhotoBomb3D/ I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution. I also made this project ",
+      "summary_cn": "Hacker News社区的各位，大家好！我想和大家分享一个我为自己打造的有趣项目。在这里试试我：https://henrygetz.github.io/PhotoBomb3D/ 我一直很喜欢折叠纸水弹，所以今年圣诞节在白象礼物交换活动中，我使用人工智能将我一个朋友的头像变成了立方体贴图，然后又变成了纸水弹。由于网上没有高质量、简单的方法来做到这一点，我应用了智能体工程来创建一个解决方案。我也做了这个项目",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "source": "Hacker News",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "行业热点",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "title_cn": "告诉HN：Opus 5.5正在积极检查许可证",
+      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT o",
+      "summary_cn": "突然之间，Opus 5.5 开始积极检查许可证，并拒绝违反任何许可证。例如，它拒绝使用minimax h3，因为其许可证规定在美国不允许使用。我删除了所有可能导致此问题的潜在引导，但问题仍然存在，并且正在编写的代码和引导（AGENTS.md / CLAUDE.md）会导致其他代理强制执行此操作。我没有要求对引导或代码进行这些更新，但它却强行进行了更新。我使用的是 Kiro，并且已将其设置为 opus-5.5，而不是 o",
+      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
+      "url": "https://news.ycombinator.com/item?id=51139671",
       "source": "Hacker News",
       "date": "2026-12-31"
     }
