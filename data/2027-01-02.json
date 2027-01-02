@@ -1,0 +1,110 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "lumen-lens-146",
+      "title_cn": "流明透镜 146",
+      "summary": "Alan Vo | Work in progress: lumen-lens-146",
+      "summary_cn": "Alan Vo | 进行中：lumen-lens-146",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://github.com/ALANDVO/lumen-lens-146",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "技术动态",
+      "title": "lumen-foundry-146",
+      "title_cn": "流明铸造厂 146",
+      "summary": "Ryan Vo | Work in progress: lumen-foundry-146",
+      "summary_cn": "Ryan Vo | 进行中：lumen-foundry-146",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://github.com/A220man/lumen-foundry-146",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "AI论文",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "title_cn": "无声影响：最小化代理间上下文如何塑造大语言模型行为",
+      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation...",
+      "summary_cn": "语言模型正越来越多地被用作与其它代理进行交互的代理，这增加了先前交互的信息可能影响后续行为的可能性。我们研究了最少的代理间上下文是否足以产生此类影响。我们使用评估...",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "http://arxiv.org/abs/2612.51184v1",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "AI论文",
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "title_cn": "Sapience：一种用于长上下文推理和持续学习的混合架构",
+      "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable tra...",
+      "summary_cn": "前沿模型通过拓宽上下文窗口来处理长输入。互补学习系统理论预测，仅有Transformer是不完整的：就像没有海马体的新皮层一样，一个基板无法同时实现快速的情景记忆和缓慢的泛化。在Sapience中，一个可替换的变压器...",
+      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
+      "url": "http://arxiv.org/abs/2612.51130v1",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "AI论文",
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "title_cn": "LaFree 世界模型：用于动作条件化 JEPA 世界模型的无标签预训练",
+      "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two...",
+      "summary_cn": "从图像进行规划的世界模型通常需要为每个片段的每个步骤提供一个动作标签。LaFreeWM 只需要为少数步骤提供标签：它在未标记的视频上端到端地训练一个紧凑的编码器和潜在动态模型，然后在之后学习真实动作。逆模型将两个……之间的变化命名为……。...",
+      "comment": "社区狂欢，实际部署成本你考虑过吗？",
+      "url": "http://arxiv.org/abs/2612.51122v1",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "新产品",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "title_cn": "如果您坚持使用社交媒体，如何重新掌控您的信息流",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "summary_cn": "戒掉社交媒体说起来容易，做起来难。但是，如果您厌倦了信息流，但又不想完全放弃社交媒体，您可以采取一些措施来重新掌控信息流，让它再次为您所用。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "新产品",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "title_cn": "政府在2027年之前再挤入一家初创企业的股份",
+      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "summary_cn": "FAA已经向这家人工智能初创公司支付费用，以帮助疏导空中交通，现在它也有机会持有该公司多达10%的股份。",
+      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "source": "TechCrunch",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "新产品",
+      "title": "AI is coming up with math that even experts find strange",
+      "title_cn": "人工智能正在提出连专家都觉得奇怪的数学方法",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "summary_cn": "人工智能现在可能正在产生自己的想法，包括一种奇怪的新型数学。",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "行业热点",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "title_cn": "2026年的大语言模型：工具循环的一年",
+      "summary": "2026 in LLMs: The year of tools in a loop",
+      "summary_cn": "2026 年的大语言模型 (LLM)：工具循环的一年",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Hacker News",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "行业热点",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "title_cn": "仅用 18 KiB 的 C 代码即可在不使用 AI 的情况下检测语音",
+      "summary": "Detecting speech without AI in just 18 KiB of C",
+      "summary_cn": "仅用 18 KiB 的 C 代码即可在不使用 AI 的情况下检测语音",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "Hacker News",
+      "date": "2027-01-01"
+    }
+  ]
+}

@@ -1,63 +1,74 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "items": [
     {
       "category": "技术动态",
-      "title": "atlas-engine-144",
-      "title_cn": "阿特拉斯引擎144",
-      "summary": "Ryan Vo | Work in progress: atlas-engine-144",
-      "summary_cn": "Ryan Vo | 进行中：atlas-engine-144",
-      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
-      "url": "https://github.com/A220man/atlas-engine-144",
-      "date": "2027-01-01"
+      "title": "lumen-lens-146",
+      "title_cn": "流明透镜 146",
+      "summary": "Alan Vo | Work in progress: lumen-lens-146",
+      "summary_cn": "Alan Vo | 进行中：lumen-lens-146",
+      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
+      "url": "https://github.com/ALANDVO/lumen-lens-146",
+      "date": "2027-01-02"
     },
     {
       "category": "技术动态",
-      "title": "axiom-foundry-145",
-      "title_cn": "axiom-foundry-145",
-      "summary": "Alan Vo | Work in progress: axiom-foundry-145",
-      "summary_cn": "Alan Vo | 进行中：axiom-foundry-145",
+      "title": "lumen-foundry-146",
+      "title_cn": "流明铸造厂 146",
+      "summary": "Ryan Vo | Work in progress: lumen-foundry-146",
+      "summary_cn": "Ryan Vo | 进行中：lumen-foundry-146",
       "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
-      "url": "https://github.com/ALANDVO/axiom-foundry-145",
-      "date": "2027-01-01"
+      "url": "https://github.com/A220man/lumen-foundry-146",
+      "date": "2027-01-02"
     },
     {
       "category": "AI论文",
       "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
-      "title_cn": "无声影响：极少的代理间上下文如何塑造大语言模型行为",
+      "title_cn": "无声影响：最小化代理间上下文如何塑造大语言模型行为",
       "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation...",
-      "summary_cn": "语言模型正越来越多地被部署为与其它代理进行交互的代理，这增加了先前交互中的信息可能影响后续行为的可能性。我们研究了最少的代理间上下文是否足以产生此类影响。我们使用评估...",
+      "summary_cn": "语言模型正越来越多地被用作与其它代理进行交互的代理，这增加了先前交互的信息可能影响后续行为的可能性。我们研究了最少的代理间上下文是否足以产生此类影响。我们使用评估...",
       "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
       "url": "http://arxiv.org/abs/2612.51184v1",
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "category": "AI论文",
       "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
       "title_cn": "Sapience：一种用于长上下文推理和持续学习的混合架构",
       "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable tra...",
-      "summary_cn": "前沿模型通过拓宽上下文窗口来处理长输入。互补学习系统理论预测，仅有Transformer是不完整的：就像没有海马体的新皮层一样，一个基板无法同时实现快速的情景记忆和缓慢的泛化。在 Sapience 中，一个可替换的 tra...",
+      "summary_cn": "前沿模型通过拓宽上下文窗口来处理长输入。互补学习系统理论预测，仅有Transformer是不完整的：就像没有海马体的新皮层一样，一个基板无法同时实现快速的情景记忆和缓慢的泛化。在Sapience中，一个可替换的变压器...",
       "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
       "url": "http://arxiv.org/abs/2612.51130v1",
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "category": "AI论文",
       "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
       "title_cn": "LaFree 世界模型：用于动作条件化 JEPA 世界模型的无标签预训练",
       "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two...",
-      "summary_cn": "从图像进行规划的世界模型通常需要为每个片段的每个步骤提供一个动作标签。LaFreeWM 只需要为少数步骤提供标签：它在未标记的视频上端到端地训练一个紧凑的编码器和潜在动态模型，然后在之后学习真实动作。逆模型为两个状态之间的变化命名，...",
-      "comment": "开源大模型又添新成员，这次能否撼动闭源模型的地位？",
+      "summary_cn": "从图像进行规划的世界模型通常需要为每个片段的每个步骤提供一个动作标签。LaFreeWM 只需要为少数步骤提供标签：它在未标记的视频上端到端地训练一个紧凑的编码器和潜在动态模型，然后在之后学习真实动作。逆模型将两个……之间的变化命名为……。...",
+      "comment": "社区狂欢，实际部署成本你考虑过吗？",
       "url": "http://arxiv.org/abs/2612.51122v1",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "新产品",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "title_cn": "如果您坚持使用社交媒体，如何重新掌控您的信息流",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "summary_cn": "戒掉社交媒体说起来容易，做起来难。但是，如果您厌倦了信息流，但又不想完全放弃社交媒体，您可以采取一些措施来重新掌控信息流，让它再次为您所用。",
+      "comment": "AI 领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
       "date": "2027-01-01"
     },
     {
       "category": "新产品",
       "title": "The government squeezes in one more startup stake before 2027",
-      "title_cn": "政府在2027年之前再挤进一家初创企业的股份",
+      "title_cn": "政府在2027年之前再挤入一家初创企业的股份",
       "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
-      "summary_cn": "美国联邦航空管理局（FAA）已经在向这家人工智能初创公司支付费用，以帮助理顺空中交通，现在它也有机会持有该公司多达10%的股份。",
-      "comment": "政策收紧，大厂合规团队又要扩编了，创新空间还剩多少？",
+      "summary_cn": "FAA已经向这家人工智能初创公司支付费用，以帮助疏导空中交通，现在它也有机会持有该公司多达10%的股份。",
+      "comment": "法规来了，短期阵痛难免，长期看是行业走向成熟的必经之路。",
       "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
       "source": "TechCrunch",
       "date": "2027-01-01"
@@ -74,37 +85,26 @@
       "date": "2026-12-31"
     },
     {
-      "category": "新产品",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "title_cn": "人工智能的坟场：一个不断更新的失败项目和初创公司名单",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "summary_cn": "从苹果公司一再推迟的Siri人工智能，到OpenAI混乱的“超级应用”发布，本文将盘点那些夭折或未达预期的AIGC项目。",
-      "comment": "又是一个「史上最强」，基准测试刷得飞起，实际应用场景待检验。",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "source": "TechCrunch",
-      "date": "2026-12-31"
+      "category": "行业热点",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "title_cn": "2026年的大语言模型：工具循环的一年",
+      "summary": "2026 in LLMs: The year of tools in a loop",
+      "summary_cn": "2026 年的大语言模型 (LLM)：工具循环的一年",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Hacker News",
+      "date": "2027-01-02"
     },
     {
       "category": "行业热点",
-      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
-      "title_cn": "Show HN：PhotoBomb3D – 打印任何图像并将其折叠成3D立方体",
-      "summary": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here: https://henrygetz.github.io/PhotoBomb3D/ I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution. I also made this project ",
-      "summary_cn": "Hacker News社区的各位，大家好！我想和大家分享一个我为自己打造的有趣项目。在这里试试我：https://henrygetz.github.io/PhotoBomb3D/ 我一直很喜欢折叠纸水弹，所以今年圣诞节在白象礼物交换活动中，我使用人工智能将我一个朋友的头像变成了立方体贴图，然后又变成了纸水弹。由于网上没有高质量、简单的方法来做到这一点，我应用了智能体工程来创建一个解决方案。我也做了这个项目",
-      "comment": "新趋势值得注意，别盲目跟风，适合自己的才是最好的。",
-      "url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "title_cn": "仅用 18 KiB 的 C 代码即可在不使用 AI 的情况下检测语音",
+      "summary": "Detecting speech without AI in just 18 KiB of C",
+      "summary_cn": "仅用 18 KiB 的 C 代码即可在不使用 AI 的情况下检测语音",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://arxiv.org/abs/2612.49265",
       "source": "Hacker News",
       "date": "2027-01-01"
-    },
-    {
-      "category": "行业热点",
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "title_cn": "告诉HN：Opus 5.5正在积极检查许可证",
-      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT o",
-      "summary_cn": "突然之间，Opus 5.5 开始积极检查许可证，并拒绝违反任何许可证。例如，它拒绝使用minimax h3，因为其许可证规定在美国不允许使用。我删除了所有可能导致此问题的潜在引导，但问题仍然存在，并且正在编写的代码和引导（AGENTS.md / CLAUDE.md）会导致其他代理强制执行此操作。我没有要求对引导或代码进行这些更新，但它却强行进行了更新。我使用的是 Kiro，并且已将其设置为 opus-5.5，而不是 o",
-      "comment": "AI 模型迭代快得飞起，有几个真正解决了实际问题？等落地案例。",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "source": "Hacker News",
-      "date": "2026-12-31"
     }
   ]
 }
